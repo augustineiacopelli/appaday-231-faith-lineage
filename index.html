@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="apple-touch-icon" href="https://augustineiacopelli.github.io/appaday/icons/231.png">
+<meta name="apple-mobile-web-app-title" content="Lineage">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="https://augustineiacopelli.github.io/appaday/manifests/231.webmanifest">
+<script src="https://augustineiacopelli.github.io/appaday/save.js" defer></script>
+<title>Faith Lineage | AppADay 231</title>
+<meta name="description" content="Chart who stood with whom in faith: godparents, sponsors, teachers and namesakes, across families and traditions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#10162a;--card:#1b2440;--line:#38456b;--ink:#eef1fa;--dim:#9aa6c6;--gold:#B8860B;--goldink:#14100a;--link:#e7b955}
+html[data-theme="light"]{--bg:#fbfaf6;--card:#ffffff;--line:#d5cfbd;--ink:#1d2233;--dim:#56607c;--link:#7a5800}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html,body{background:var(--bg);color:var(--ink)}
+body{font:16px/1.45 'Public Sans',system-ui,sans-serif;min-height:100dvh;display:flex;flex-direction:column;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2;overflow-wrap:anywhere}
+h1{font-size:19px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+h2{font-size:20px}h3{font-size:16px;margin:14px 0 6px}
+a{color:var(--link)}
+button,input,select,textarea{font:inherit;color:inherit}
+button,.btn{min-height:44px;min-width:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;overflow-wrap:anywhere}
+button.primary{background:var(--gold);border-color:var(--gold);color:var(--goldink);font-weight:700}
+button.quiet{background:none;border-color:transparent;color:var(--link)}
+button.danger{border-color:#c0473c;color:#e5776c}
+button.icon{padding:8px}button.icon svg{width:22px;height:22px;display:block}
+button[aria-pressed="true"]{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+input,select,textarea{min-height:44px;width:100%;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);min-width:0}
+input[type=checkbox]{width:22px;height:22px;min-height:0;flex:none}
+input[type=range]{padding:0;border:0;background:none}
+label{display:block;font-size:13px;color:var(--dim);margin:10px 0 4px}
+header{padding:6px max(10px,env(safe-area-inset-right)) 0 max(10px,env(safe-area-inset-left));border-bottom:1px solid var(--line)}
+.bar{display:flex;gap:8px;align-items:center;margin-bottom:6px;flex-wrap:wrap}
+.back{display:inline-flex;align-items:center;min-height:44px;font-size:14px;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:2px;flex:1 1 280px}
+nav a{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;text-decoration:none;color:var(--dim);font-weight:600;font-size:15px}
+nav a[aria-current]{background:var(--card);color:var(--ink);box-shadow:inset 0 -3px 0 var(--gold)}
+.search{position:relative;flex:1 1 160px}
+#results{position:absolute;z-index:30;left:0;right:0;top:48px;background:var(--card);border:1px solid var(--line);border-radius:10px;max-height:50dvh;overflow:auto}
+#results button{display:block;width:100%;text-align:left;border:0;border-radius:0}
+#banner{padding:6px 12px;background:var(--card);border-bottom:1px solid var(--line);font-size:14px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
+#layout{flex:1;display:flex;min-height:0}
+main{flex:1;min-width:0;display:flex;flex-direction:column}
+.page{width:100%;max-width:760px;margin:0 auto;padding:14px 12px 30px}
+aside{width:360px;flex:none;border-left:1px solid var(--line);overflow:auto;max-height:calc(100dvh - 130px);padding:12px}
+footer{text-align:center;padding:2px 0 max(2px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row>.grow{flex:1;min-width:120px}
+.dim{color:var(--dim)}.small{font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0;overflow-wrap:anywhere}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chips button{font-size:14px}
+.note{border-left:3px solid var(--dim);padding:2px 4px 2px 10px;margin:8px 0;font-size:13px;color:var(--dim);display:flex;gap:8px;align-items:center}
+.note span{flex:1}
+.err{color:#e5776c;font-size:14px;margin:6px 0}
+/* stage */
+.stage{position:relative;flex:1;min-height:340px;height:calc(100dvh - 400px);overflow:hidden;touch-action:none}
+.stage svg{width:100%;height:100%;display:block;cursor:grab;user-select:none;-webkit-user-select:none}
+.zoomers{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px}
+.stagebtns{position:absolute;left:8px;top:8px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 70px)}
+.stage svg .th,.stage svg .pp,.tl .th{cursor:pointer;transition:opacity .2s}
+.stage svg .far .nm,.stage svg .far .num,.stage svg .far .rowl{display:none}
+.stage svg .farlab{display:none}.stage svg .far .farlab{display:block}
+.faded.th{opacity:.08}.faded.pp,.faded.par,.faded.cap,.faded.life{opacity:.25}
+.th.later{display:none}
+.th.maybe{opacity:.4}.th.maybe .ln{stroke-dasharray:2 5!important}
+.th.old{opacity:.6}
+.th.fresh .ln{stroke-width:4.4}
+.pp.future .nd{fill:none}.pp.future .num{display:none}
+.legend{display:flex;gap:4px;flex-wrap:wrap;justify-content:center;padding:4px 6px}
+.legend button{display:inline-flex;align-items:center;gap:6px;font-size:13px;background:none}
+.yearbar{display:flex;gap:6px;align-items:center;padding:4px 8px;flex-wrap:wrap}
+.yearbar input{flex:1 1 140px}
+.yearbar .yr{font:700 24px Fraunces,Georgia,serif;min-width:64px;text-align:center}
+.yearbar .cap{flex-basis:100%;text-align:center}
+/* timeline */
+.tlscroll{overflow:auto;max-height:calc(100dvh - 300px);min-height:300px;border-block:1px solid var(--line);touch-action:pan-x pan-y}
+.tl{display:grid;width:max-content}
+.tl svg{display:block}
+.tlcorner{position:sticky;left:0;top:0;z-index:3;background:var(--bg)}
+.tlhead{position:sticky;top:0;z-index:2;background:var(--bg)}
+.tlnames{position:sticky;left:0;z-index:2;background:var(--bg);border-right:1px solid var(--line)}
+/* person */
+.chain{list-style:none;border-left:4px solid var(--line);padding-left:10px;margin:8px 0 8px 4px}
+.chain li{margin:8px 0;padding-left:8px;border-left:4px solid transparent;overflow-wrap:anywhere}
+.chain .chain{margin-left:0}
+.who{background:none;border:0;padding:0 4px 0 0;min-height:44px;font-weight:700;text-align:left;color:var(--ink);text-decoration:underline}
+.ms{display:flex;gap:8px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}
+.ms>div{flex:1;min-width:0;overflow-wrap:anywhere}
+.swatch{flex:none;vertical-align:middle}
+.entry{display:block;width:100%;text-align:left;margin:8px 0;padding:10px 12px}
+/* modal */
+#modal{position:fixed;inset:0;background:rgba(5,8,18,.6);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+#sheet{background:var(--card);border:1px solid var(--line);border-radius:16px 16px 0 0;width:100%;max-width:560px;max-height:92dvh;overflow:auto;padding:14px 16px max(16px,env(safe-area-inset-bottom))}
+.sheethead{display:flex;align-items:center;gap:8px;position:sticky;top:-14px;background:var(--card);padding:6px 0;z-index:2}
+.sheethead h2{flex:1;min-width:0}
+.step{border-top:1px solid var(--line);margin-top:12px;padding-top:4px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;justify-content:flex-end}
+.check{display:flex;gap:10px;align-items:center;min-height:44px}
+#toast{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:60;width:max-content;max-width:94vw}
+#toast div{background:var(--ink);color:var(--bg);border-radius:12px;padding:8px 14px;display:flex;gap:12px;align-items:center}
+#toast button{background:var(--bg);color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.welcome{text-align:center}
+.welcome svg{width:100%;max-width:340px;height:170px;margin:12px auto;display:block}
+.welcome path{stroke-dasharray:260;stroke-dashoffset:260;animation:draw 2.4s ease forwards}
+.welcome .actions{justify-content:center}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(min-width:700px){#modal{align-items:center}#sheet{border-radius:16px}#toolbar nav{flex:0 0 380px}}
+@media(max-width:899px){aside{position:fixed;left:0;right:0;bottom:0;width:auto;max-height:52dvh;background:var(--card);border-top:2px solid var(--gold);border-left:0;z-index:20}}
+@media(max-height:500px){.stage{height:70dvh;min-height:260px}.tlscroll{max-height:80dvh;min-height:240px}aside{max-height:70dvh}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.welcome path{stroke-dashoffset:0}}
+@media print{header,footer,aside,.zoomers,.stagebtns,.yearbar,#toast,#banner,#modal{display:none!important}body{background:#fff;color:#000}.stage{height:auto;overflow:visible}.tlscroll{max-height:none;overflow:visible}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="back" href="https://augustineiacopelli.github.io/appaday/">&larr; AppADay</a>
+    <h1>Faith Lineage</h1>
+    <button type="button" id="addBtn" class="primary">+ Add</button>
+    <button type="button" id="gear" class="icon" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></button>
+  </div>
+  <div class="bar" id="toolbar">
+    <nav aria-label="Views"><a href="#person">Person</a><a href="#weave">Weave</a><a href="#timeline">Timeline</a><a href="#list">List</a></nav>
+    <div class="search"><input id="search" type="search" placeholder="Find a person" aria-label="Find a person" autocomplete="off"><div id="results" hidden></div></div>
+  </div>
+</header>
+<div id="banner" hidden></div>
+<div id="layout">
+  <main id="view" tabindex="-1"></main>
+  <aside id="panel" hidden aria-label="Chosen person"></aside>
+</div>
+<footer><a class="back" href="https://augustineiacopelli.github.io/appaday/">AppADay portfolio</a></footer>
+<div id="modal" hidden><div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"></div></div>
+<div id="toast" role="status"></div>
+<div id="live" class="sr" aria-live="polite"></div>
+<script id="fl-layout">
+/* Faith Lineage layout engine, planning reference. Pure: no DOM, no Date, no Math.random.
+   Exports: rng, buildGraph, crossings, orderWeave, orderTimeline, packLanes */
+(function(root){
+'use strict';
+function rng(seed){let s=(seed%2147483646)+1;return()=>(s=(s*16807)%2147483647)/2147483647;}
+
+/* g = {rows, units:[{id,row,m:[personId]}], threads:[{from:[ids],to:id}], parents:[{from:[ids],to:id}]}
+   A thread's group becomes ONE edge from the mean of its members when they share a unit, else one edge per member.
+   Edges that skip rows get invisible one-slot units so ordering leaves a gap for them. */
+function buildGraph(g){
+  const ix={},rowOf=[],units=[],E=[];let n=0;
+  const slot=(k,r)=>{ix[k]=n;rowOf[n]=r;return n++;};
+  g.units.forEach(u=>units.push({id:u.id,row:u.row,m:u.m.map(p=>slot(p,u.row))}));
+  const home={};g.units.forEach(u=>u.m.forEach(p=>home[p]=u.id));
+  const add=(a,b,w)=>{let ra=rowOf[a],rb=rowOf[b];if(ra===rb)return;if(ra>rb){[a,b]=[b,a];[ra,rb]=[rb,ra];}
+    let p=a;for(let r=ra+1;r<rb;r++){const d=slot('~'+n,r);units.push({id:'~'+d,row:r,m:[d],dummy:true});E.push([r-1,p,d,w]);p=d;}
+    E.push([rb-1,p,b,w]);};
+  const group=(list,w)=>list.forEach(t=>{const same=t.from.length>1&&t.from.every(p=>home[p]===home[t.from[0]]);
+    (same?[t.from[0]]:t.from).forEach(p=>add(ix[p],ix[t.to],w));});
+  group(g.threads,3);group(g.parents,1);
+  const adj=Array.from({length:n},()=>[]);E.forEach(([r,a,b,w])=>{adj[a].push([b,w]);adj[b].push([a,w]);});
+  return{rows:g.rows,n,ix,rowOf,units,E,adj};
+}
+/* Weighted crossings between neighbouring rows, Fenwick tree, O(E log V). */
+function crossings(G,pos,weighted){
+  const by=Array.from({length:G.rows},()=>[]);G.E.forEach(e=>by[e[0]].push([pos[e[1]],pos[e[2]],weighted===false?1:e[3]]));
+  let sum=0;const size=G.n+2;
+  by.forEach(es=>{es.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);const t=new Float64Array(size);let tot=0;
+    es.forEach(([,v,w])=>{let q=0;for(let i=v+1;i;i-=i&-i)q+=t[i];sum+=w*(tot-q);for(let i=v+1;i<size;i+=i&-i)t[i]+=w;tot+=w;});});
+  return sum;
+}
+/* start: optional [[unitId,...] per row] from the last layout. With start, only polish runs, so people stay near where they were. */
+function orderWeave(g,opt){
+  opt=opt||{};const G=buildGraph(g),R=rng(opt.seed||7),now=opt.now||(()=>0),budget=opt.budget||900,maxStarts=opt.maxStarts||40,t0=now();
+  const pos=new Int32Array(G.n);
+  const place=l=>{let i=0;l.forEach(u=>u.m.forEach(m=>pos[m]=i++));};
+  const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+  const base=()=>Array.from({length:G.rows},(_,r)=>G.units.filter(u=>u.row===r).map(u=>({id:u.id,dummy:u.dummy,m:u.m.slice()})));
+  // crossings among the edges of block A placed left of block B, minus the reverse
+  const gain=(A,B)=>{let d=0;for(const a of A)for(const[va,wa]of G.adj[a])for(const b of B)for(const[vb,wb]of G.adj[b]){
+    if(G.rowOf[va]!==G.rowOf[vb])continue;const x=pos[va]-pos[vb];if(x>0)d+=wa*wb;else if(x<0)d-=wa*wb;}return d;};
+  const polish=o=>{let moved=true,guard=0;while(moved&&guard++<30){moved=false;o.forEach(l=>{
+    for(let i=0;i+1<l.length;i++)if(gain(l[i].m,l[i+1].m)>0){[l[i],l[i+1]]=[l[i+1],l[i]];place(l);moved=true;}
+    l.forEach(u=>{for(let k=0;k+1<u.m.length;k++)if(gain([u.m[k]],[u.m[k+1]])>0){[u.m[k],u.m[k+1]]=[u.m[k+1],u.m[k]];place(l);moved=true;}});});}};
+  const sweep=(o,dir)=>{const seq=o.map((_,i)=>i);if(dir<0)seq.reverse();seq.forEach(r=>{const l=o[r],bc={};
+    l.forEach(u=>u.m.forEach(m=>{const near=G.adj[m].filter(([v])=>dir===0||(dir>0?G.rowOf[v]<r:G.rowOf[v]>r));let s=0,w=0;
+      near.forEach(([v,k])=>{s+=k*pos[v]/(o[G.rowOf[v]].size||1);w+=k;});bc[m]=w?s/w:pos[m]/(l.size||1);}));
+    l.forEach(u=>u.m.sort((a,b)=>bc[a]-bc[b]));const ub=u=>u.m.reduce((a,m)=>a+bc[m],0)/u.m.length;l.sort((a,b)=>ub(a)-ub(b));place(l);});};
+  const sizes=o=>o.forEach(l=>l.size=l.reduce((a,u)=>a+u.m.length,0));
+  let best=null,bc=Infinity,starts=0,first=null;
+  const keep=o=>{const c=crossings(G,pos);if(c<bc){bc=c;best=o.map(l=>l.map(u=>({id:u.id,dummy:u.dummy,m:u.m.slice()})));}return c;};
+  if(opt.start){const o=base();o.forEach((l,r)=>{const at={};(opt.start[r]||[]).forEach((id,i)=>at[id]=i);
+      l.forEach(u=>{if(!(u.id in at))at[u.id]=1e6;});l.sort((a,b)=>at[a.id]-at[b.id]);});sizes(o);o.forEach(place);sweepNew(o);polish(o);keep(o);starts=1;}
+  else do{const o=base().map(l=>{l.forEach(u=>shuf(u.m));return shuf(l);});sizes(o);o.forEach(place);if(first===null)first=crossings(G,pos);
+    for(let i=0;i<10;i++){sweep(o,[1,-1,0][i%3]);keep(o);}polish(o);keep(o);starts++;}while(starts<maxStarts&&now()-t0<budget);
+  function sweepNew(o){o.forEach(l=>{const known=new Set((opt.start||[]).flat());l.filter(u=>!known.has(u.id)).forEach(u=>{const nb=u.m.flatMap(m=>G.adj[m].map(([v])=>pos[v]/(o[G.rowOf[v]].size||1)));
+      if(!nb.length)return;const want=nb.reduce((a,b)=>a+b,0)/nb.length*l.size;l.splice(l.indexOf(u),1);let i=0,c=0;while(i<l.length&&c<want){c+=l[i].m.length;i++;}l.splice(i,0,u);});place(l);});}
+  const inv=[];Object.keys(G.ix).forEach(k=>inv[G.ix[k]]=k);
+  best.forEach(place);
+  return{rows:best.map(l=>l.map(u=>({id:u.id,dummy:!!u.dummy,m:u.m.map(m=>inv[m])}))),weighted:bc,crossings:crossings(G,pos,false),randomWeighted:first,starts,ms:now()-t0};
+}
+/* Timeline: households stay together; order them so threads are short (short threads pass over fewer lifelines).
+   units:[{id,m:[ids],birth}], threads:[{from:[ids],to}] -> flat list of person ids. */
+function orderTimeline(units,threads,opt){
+  opt=opt||{};const R=rng(opt.seed||7),starts=opt.maxStarts||12,now=opt.now||(()=>0),t0=now(),budget=opt.budget||500;
+  let best=null,bl=Infinity,first=null;const pos={};
+  const put=l=>{let i=0;l.forEach(u=>u.m.forEach(p=>pos[p]=i++));};
+  const inc={};threads.forEach(t=>[...t.from,t.to].forEach(p=>(inc[p]=inc[p]||[]).push(t)));
+  const span=t=>{const a=[...t.from,t.to].map(p=>pos[p]);return Math.max(...a)-Math.min(...a);};
+  const total=()=>threads.reduce((a,t)=>a+span(t),0);
+  let s=0;
+  do{const l=units.map(u=>({id:u.id,m:u.m.slice(),b:u.birth||0}));
+    if(s===0)l.sort((a,b)=>a.b-b.b);else for(let i=l.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[l[i],l[j]]=[l[j],l[i]];}
+    put(l);if(first===null)first=total();
+    for(let k=0;k<40;k++){const w={};l.forEach(u=>{let q=0,c=0;u.m.forEach(p=>(inc[p]||[]).forEach(t=>[...t.from,t.to].forEach(o=>{if(!u.m.includes(o)){q+=pos[o];c++;}})));const me=pos[u.m[0]];w[u.id]=c?(q/c+me)/2:me;});l.sort((a,b)=>w[a.id]-w[b.id]);put(l);}
+    let c=total(),mv=true,g=0;while(mv&&g++<25){mv=false;
+      for(let i=0;i<l.length;i++)for(const d of[1,2,4]){if(i+d>=l.length)continue;const u=l.splice(i,1)[0];l.splice(i+d,0,u);put(l);const n=total();if(n<c){c=n;mv=true;}else{l.splice(i+d,1);l.splice(i,0,u);put(l);}}
+      l.forEach(u=>{for(let k=0;k+1<u.m.length;k++){[u.m[k],u.m[k+1]]=[u.m[k+1],u.m[k]];put(l);const n=total();if(n<c){c=n;mv=true;}else{[u.m[k],u.m[k+1]]=[u.m[k+1],u.m[k]];put(l);}}});
+      if(now()-t0>budget*1.5)break;}
+    if(c<bl){bl=c;best=l.flatMap(u=>u.m.slice());}s++;
+  }while(s<starts&&now()-t0<budget);
+  return{order:best,length:bl,firstLength:first,starts:s,ms:now()-t0};
+}
+/* Interval packing. items:[{a,b,...}] gets .lane so overlapping spans never share a lane. Returns lane count.
+   Used for knots under a row, arcs above a row, and same-year threads on the Timeline. */
+function packLanes(items,pad){pad=pad||0;const ends=[];items.slice().sort((x,y)=>x.a-y.a||x.b-y.b).forEach(it=>{let i=ends.findIndex(e=>e+pad<it.a);if(i<0){i=ends.length;ends.push(0);}ends[i]=it.b;it.lane=i;});return ends.length;}
+const api={rng,buildGraph,crossings,orderWeave,orderTimeline,packLanes};
+if(typeof module!=='undefined')module.exports=api;else root.FLLayout=api;
+})(typeof window!=='undefined'?window:globalThis);
+</script>
+<script id="fl-traditions">
+/* Faith Lineage tradition packs. Data only.
+   Role: [key, label, flags]  flags: * officiant, + optional, g group of people, w witness (thinner thread) */
+(function(root){
+'use strict';
+var GROUPS={
+welcome:{label:'Welcome',dash:'',dark:'#d28a21',light:'#c17a00'},
+affirm:{label:'Affirm and join',dash:'9 5',dark:'#e0281c',light:'#971c11'},
+named:{label:'Named for',dash:'2 5',dark:'#4660f3',light:'#2d3dbe'},
+teach:{label:'Teaching',dash:'14 4 2 4',dark:'#16b09b',light:'#1da09a'},
+care:{label:'Kinship by care',dash:'5 3',dark:'#c03ab8',light:'#ca59e4'},
+other:{label:'Other',dash:'1 6',dark:'#9aa6c6',light:'#66708c'}
+};
+function M(id,label,group,roles,once){return{id:id,label:label,group:group,roles:roles,once:once!==false};}
+var PACKS=[
+{id:'catholic',label:'Catholic',line:'Godparents stand at baptism and a sponsor stands at confirmation. Families and communities vary.',ms:[
+ M('baptism','Baptism','welcome',[['godmother','godmother'],['godfather','godfather'],['witness','Christian witness','+w'],['officiant','baptized by','*']]),
+ M('confirmation','Confirmation','affirm',[['sponsor','sponsor'],['officiant','confirmed by','*']]),
+ M('reception','Reception into full communion','affirm',[['sponsor','sponsor']])],
+ src:['https://www.ewtn.com/catholicism/library/baptism-sponsors-10381']},
+{id:'orthodox',label:'Orthodox',line:'Baptism and chrismation are one event, with a godparent or more. Families and communities vary.',ms:[
+ M('baptism','Baptism and chrismation','welcome',[['godparent','godparent'],['officiant','priest','*']]),
+ M('reception','Reception by chrismation','affirm',[['sponsor','sponsor']])],
+ src:['https://orthodoxwiki.org/Godparents','https://oca.org/questions/sevensacraments/baptismal-sponsors']},
+{id:'anglican',label:'Episcopal or Anglican',line:'Godparents and sponsors are usual, and parents may be among them. Families and communities vary.',ms:[
+ M('baptism','Baptism','welcome',[['godparent','godparent'],['sponsor','sponsor']]),
+ M('confirmation','Confirmation or reception','affirm',[['presenter','presenter','+'],['officiant','bishop','*']])],
+ src:['https://bcponline.org/Baptism/concernbaptism.html']},
+{id:'lutheran',label:'Lutheran',line:'Baptism sponsors are customary, in any number. Families and communities vary.',ms:[
+ M('baptism','Baptism','welcome',[['sponsor','sponsor or godparent'],['witness','witness','+w'],['officiant','baptized by','*']]),
+ M('confirmation','Confirmation','affirm',[['mentor','mentor','+']])],
+ src:['https://lcms.org/faqs/doctrine','https://www.livinglutheran.org/choosing-godparents/']},
+{id:'methodist',label:'Methodist',line:'A parent or another member may stand as sponsor at baptism. Families and communities vary.',ms:[
+ M('baptism','Baptism','welcome',[['parent','parent as sponsor'],['sponsor','sponsor or godparent']]),
+ M('confirmation','Confirmation','affirm',[['mentor','mentor','+']])],
+ src:['https://www.umc.org/content/ask-the-umc-what-is-expected-of-godparents']},
+{id:'reformed',label:'Presbyterian or Reformed',line:'The congregation makes promises at baptism. Families and communities vary.',ms:[
+ M('baptism','Baptism','welcome',[['sponsor','sponsor','+'],['congregation','the congregation','g']]),
+ M('confirmation','Confirmation or profession of faith','affirm',[['mentor','mentor','+']])],
+ src:['https://www.pcusa.org/sacraments-baptism-faqs']},
+{id:'baptist',label:'Baptist and believer\'s baptism',line:'Children may be dedicated, and baptism follows a personal profession of faith. Families and communities vary.',ms:[
+ M('dedication','Child dedication','welcome',[['parent','parent'],['congregation','the congregation','g'],['mentor','mentor','+']]),
+ M('baptism','Baptism','affirm',[['officiant','baptized by','*'],['mentor','mentor','+']])],
+ src:['https://www.baptistpress.com/resource-library/news/church-celebrates-life-with-baby-dedications/','https://www.baptistpress.com/resource-library/sbc-life-articles/understanding-baptism/','https://christianityfaq.com/baptist-godparent/']},
+{id:'christian',label:'Other Christian',line:'Record each role in your own words. Families and communities vary.',ms:[
+ M('baptism','Baptism','welcome',[['free','stood with']]),
+ M('dedication','Dedication','welcome',[['free','stood with']]),
+ M('confirmation','Confirmation','affirm',[['free','stood with']])],src:[]},
+{id:'jewish',label:'Jewish',line:'Judaism has no official godparents. These are honors given at particular moments. Families and communities vary.',ms:[
+ M('brit','Brit milah','welcome',[['sandek','sandek'],['kvatter','kvatter'],['kvatterin','kvatterin'],['blessings','blessings and naming'],['officiant','mohel','*'],['honorary','honorary godparent','+']]),
+ M('naming','Baby naming (simchat bat, brit bat, zeved habat)','welcome',[['honor','honored guest'],['officiant','led by','*']]),
+ M('namedfor','Named for','named',[['namesake','namesake']]),
+ M('mitzvah','Bar, bat or b\'nai mitzvah','affirm',[['teacher','teacher or tutor','+'],['aliyah','honored with an aliyah','+']]),
+ M('conversion','Conversion','affirm',[['rabbi','sponsoring rabbi'],['officiant','beit din member','*']])],
+ src:['https://www.myjewishlearning.com/article/ask-the-expert-whats-a-jewish-godparent/','https://aish.com/honors-extended-at-bris-milah/','https://www.myjewishlearning.com/article/naming-children/','https://www.myjewishlearning.com/article/what-happens-on-the-day-of-conversion/','https://www.myjewishlearning.com/article/the-elements-of-a-brit-bat/','https://www.myjewishlearning.com/article/bar-and-bat-mitzvah-101','https://www.myjewishlearning.com/article/the-parents-role-in-a-barbat-mitzvah-service/']},
+{id:'muslim',label:'Muslim',line:'Islam has no godparent. Families remember who welcomed a child, and teachers pass on the Qur\'an.',ms:[
+ M('newborn','Newborn customs','welcome',[['adhan','adhan by','+'],['tahnik','tahnik by','+'],['namer','name chosen by','+'],['aqiqah','aqiqah arranged by','+']]),
+ M('ijazah','Qur\'an ijazah','teach',[['teacher','teacher']],false),
+ M('milk','Milk kinship','care',[['nurse','nursed by']],false),
+ M('shahada','Shahada','affirm',[['witness','witness','+']]),
+ M('kirve','Kirve (regional custom, eastern Turkey)','care',[['kirve','kirve']])],
+ src:['https://fiqh.islamonline.net/en/can-a-muslim-woman-be-a-godmother','https://fiqh.islamonline.net/en/welcoming-a-newborn-in-islam-aqeeqah/','https://seekersguidance.org/answers/hanafi-fiqh/who-becomes-a-mahram-through-breastfeeding/','https://seekersguidance.org/answers/calling-to-islam/does-taking-shahada-require-witnesses/','https://islamansiklopedisi.org.tr/kirve','https://seekersguidance.org/uncategorized/can-i-teach-quran-despite-not-having-obtained-an-ijaza/','https://alsalam.ac.uk/?p=15755']},
+{id:'none',label:'Other or none',line:'Any milestone, any role.',ms:[
+ M('welcome','A welcome','welcome',[['free','stood with']]),
+ M('join','Affirming or joining','affirm',[['free','stood with']]),
+ M('namedfor','Named for','named',[['namesake','namesake']]),
+ M('teaching','Teaching or mentoring','teach',[['teacher','teacher']],false),
+ M('care','Kinship by care','care',[['free','stood with']],false),
+ M('other','Other','other',[['free','stood with']],false)],src:[]}
+];
+function pack(id){for(var i=0;i<PACKS.length;i++)if(PACKS[i].id===id)return PACKS[i];return PACKS[PACKS.length-1];}
+function milestone(t,type){var p=pack(t);for(var i=0;i<p.ms.length;i++)if(p.ms[i].id===type)return p.ms[i];return{id:type,label:'Milestone',group:'other',roles:[['free','stood with']],once:false};}
+function roleDef(t,type,key){var r=milestone(t,type).roles;for(var i=0;i<r.length;i++)if(r[i][0]===key)return{key:r[i][0],label:r[i][1],flags:r[i][2]||''};return{key:key,label:'stood with',flags:''};}
+var api={GROUPS:GROUPS,PACKS:PACKS,pack:pack,milestone:milestone,roleDef:roleDef};
+if(typeof module!=='undefined')module.exports=api;else root.FLTrad=api;
+})(typeof window!=='undefined'?window:globalThis);
+</script>
+<script id="fl-core">
+/* Faith Lineage core. Pure: no DOM. */
+(function(root){
+'use strict';
+var T=typeof module!=='undefined'?require('./traditions.js'):root.FLTrad;
+var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+var has=function(o,k){return Object.prototype.hasOwnProperty.call(o,k);};
+var ID_CHARS='abcdefghijklmnopqrstuvwxyz0123456789';
+function newId(){var a=new Uint8Array(12),s='';(root.crypto||globalThis.crypto).getRandomValues(a);for(var i=0;i<12;i++)s+=ID_CHARS[a[i]%36];return s;}
+function emptyDoc(name){return{v:1,id:newId(),name:name||'My chart',people:{},houses:{},events:{},tombs:{},me:null,updatedAt:Date.now()};}
+function newPerson(name){return{id:newId(),name:name,birth:null,death:null,status:'unknown',house:null,parents:[],partners:[],row:null,note:'',updatedAt:Date.now()};}
+
+/* ---- dates: never invent one ---- */
+var DRE=/^\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$/;
+function year(s){return parseInt(s.slice(0,4),10);}
+function cleanDate(d){if(!d||typeof d!=='object')return null;var k=d.kind,lo=String(d.lo||''),hi=String(d.hi||lo);
+  if(['exact','year','about','range'].indexOf(k)<0||!DRE.test(lo)||!DRE.test(hi))return null;
+  if(year(lo)>year(hi)){var t=lo;lo=hi;hi=t;}return{lo:lo,hi:hi,kind:k};}
+function makeDate(kind,a,b){
+  if(kind==='exact')return a&&a.length===10?cleanDate({lo:a,hi:a,kind:kind}):null;
+  var y=parseInt(a,10);if(!(y>=1000&&y<=2200))return null;
+  if(kind==='year')return{lo:String(y),hi:String(y),kind:kind};
+  if(kind==='about')return{lo:String(y-2),hi:String(y+2),kind:kind};
+  if(kind==='range'){var z=parseInt(b,10);if(!(z>=1000&&z<=2200))return null;return cleanDate({lo:String(y),hi:String(z),kind:kind});}
+  return null;}
+function dateText(d){if(!d)return'date not known';
+  if(d.kind==='about')return'about '+(year(d.lo)+2);
+  if(d.kind==='range')return year(d.lo)+' to '+year(d.hi);
+  if(d.kind==='exact'&&d.lo.length===10)return parseInt(d.lo.slice(8),10)+' '+MONTHS[parseInt(d.lo.slice(5,7),10)-1]+' '+year(d.lo);
+  return String(year(d.lo));}
+function uncertain(d){return!!d&&(d.kind==='about'||d.kind==='range');}
+function span(d){return d?[year(d.lo),year(d.hi)]:null;}
+/* where a date falls on the timeline, in years; uncertain dates stand in the middle of their band */
+function datePos(d){if(!d)return null;return(year(d.lo)+year(d.hi))/2+0.5;}
+function sliderState(d,y){if(y===null)return'solid';if(!d)return'hidden';if(y<year(d.lo))return'hidden';if(uncertain(d)&&y<year(d.hi))return'maybe';return'solid';}
+function lifeline(p,evDates,nowYear){
+  var lows=[],highs=[];evDates.forEach(function(d){if(d){lows.push(year(d.lo));highs.push(year(d.hi));}});
+  var first=lows.length?Math.min.apply(null,lows):null,last=highs.length?Math.max.apply(null,highs):null,o={};
+  o.start=p.birth?datePos(p.birth):first;o.birthKnown=!!p.birth;
+  if(p.death){o.end=datePos(p.death);o.endKind='died';}
+  else if(p.status==='living'){o.end=nowYear;o.endKind='living';}
+  else{o.end=last!==null?last+1:(p.birth?year(p.birth.hi)+1:null);o.endKind='fade';}
+  return o;}
+
+/* ---- visible sponsorships ---- */
+function isOfficiant(ev,r){return T.roleDef(ev.tradition,ev.type,r.role).flags.indexOf('*')>=0;}
+function groupOf(ev){return T.milestone(ev.tradition,ev.type).group;}
+function msLabel(ev){return ev.label||T.milestone(ev.tradition,ev.type).label;}
+function roleLabel(ev,r){return r.label||T.roleDef(ev.tradition,ev.type,r.role).label;}
+/* one thread per event: the sponsors together to the person it was for */
+function threads(doc,opt){opt=opt||{};var out=[];Object.keys(doc.events).forEach(function(id){var e=doc.events[id];if(!doc.people[e.person])return;
+    var from=[],witnessOnly=true;e.roles.forEach(function(r){if(!r.who||!doc.people[r.who]||r.who===e.person)return;if(!opt.officiants&&isOfficiant(e,r))return;if(from.indexOf(r.who)<0)from.push(r.who);if(T.roleDef(e.tradition,e.type,r.role).flags.indexOf('w')<0)witnessOnly=false;});
+    if(from.length)out.push({ev:id,from:from.sort(),to:e.person,group:groupOf(e),date:e.date,thin:witnessOnly});});
+  return out;}
+/* how many different people each has stood with: officiants and namesakes never count */
+function circle(doc){var sets={};Object.keys(doc.events).forEach(function(id){var e=doc.events[id];if(groupOf(e)==='named'||!doc.people[e.person])return;
+    e.roles.forEach(function(r){if(r.who&&r.who!==e.person&&!isOfficiant(e,r)){(sets[r.who]=sets[r.who]||{})[e.person]=1;}});});
+  var out={};Object.keys(doc.people).forEach(function(p){out[p]=sets[p]?Object.keys(sets[p]).length:0;});return out;}
+
+/* ---- rows (generations) ---- */
+function finder(){var p={};function f(x){if(!has(p,x))p[x]=x;while(p[x]!==x){p[x]=p[p[x]];x=p[x];}return x;}return{find:f,join:function(a,b){a=f(a);b=f(b);if(a!==b)p[a]=b;}};}
+/* partners share a level, a child sits below its parents. null + loop member when links contradict */
+function levels(doc){
+  var ids=Object.keys(doc.people),u=finder(),clu=finder(),i;
+  ids.forEach(function(id){var p=doc.people[id];u.find(id);p.partners.forEach(function(q){if(doc.people[q]){u.join(id,q);clu.join(id,q);}});p.parents.forEach(function(q){if(doc.people[q])clu.join(id,q);});});
+  var out={},inn={},nodes={};ids.forEach(function(id){var n=u.find(id);nodes[n]=1;});
+  ids.forEach(function(id){doc.people[id].parents.forEach(function(q){if(!doc.people[q])return;var a=u.find(q),b=u.find(id);(out[a]=out[a]||[]).push({to:b,child:id,parent:q});inn[b]=(inn[b]||0)+1;});});
+  var order=[],deg={},level={};Object.keys(nodes).forEach(function(n){deg[n]=inn[n]||0;level[n]=0;if(!deg[n])order.push(n);});
+  for(i=0;i<order.length;i++){var n=order[i];(out[n]||[]).forEach(function(e){level[e.to]=Math.max(level[e.to],level[n]+1);if(--deg[e.to]===0)order.push(e.to);});}
+  if(order.length<Object.keys(nodes).length){var bad=null;Object.keys(out).forEach(function(n){if(deg[n]>0)out[n].forEach(function(e){if(!bad&&deg[e.to]>0)bad=e;});});return{loop:bad};}
+  for(i=order.length-1;i>=0;i--){var m=order[i];if(!inn[m]&&out[m]){level[m]=Math.min.apply(null,out[m].map(function(e){return level[e.to];}))-1;}}
+  var r={};ids.forEach(function(id){r[id]=level[u.find(id)];});return{level:r,cluster:function(id){return clu.find(id);}};}
+function wouldLoop(doc){var l=levels(doc);return l.loop||null;}
+function assignRows(doc){
+  var l=levels(doc),ids=Object.keys(doc.people),rows={};
+  if(l.loop){ids.forEach(function(id){rows[id]=0;});return{rows:rows,count:ids.length?1:0};}
+  var cl={};ids.forEach(function(id){var c=l.cluster(id);(cl[c]=cl[c]||[]).push(id);});
+  var off={},base={};Object.keys(cl).forEach(function(c){var v=cl[c].filter(function(id){return doc.people[id].birth;}).map(function(id){return year(doc.people[id].birth.lo)-27*l.level[id];}).sort(function(a,b){return a-b;});
+    if(v.length)base[c]=v[Math.floor(v.length/2)];});
+  var keys=Object.keys(base),min=keys.length?Math.min.apply(null,keys.map(function(c){return base[c];})):0;
+  keys.forEach(function(c){off[c]=Math.round((base[c]-min)/27);});
+  var th=threads(doc,{}),changed=true,guard=0;
+  while(guard++<50){changed=false;th.forEach(function(t){t.from.forEach(function(f){var a=l.cluster(f),b=l.cluster(t.to);if(a===b)return;
+        if(has(off,a)&&!has(off,b)){off[b]=off[a]+l.level[f]+1-l.level[t.to];changed=true;}
+        else if(has(off,b)&&!has(off,a)){off[a]=off[b]+l.level[t.to]-1-l.level[f];changed=true;}});});
+    if(!changed){var left=Object.keys(cl).filter(function(c){return!has(off,c);});if(!left.length)break;off[left[0]]=0;}}
+  ids.forEach(function(id){var p=doc.people[id];rows[id]=(off[l.cluster(id)]||0)+l.level[id]+(p.row||0);});
+  var used=ids.map(function(id){return rows[id];}).filter(function(v,i,a){return a.indexOf(v)===i;}).sort(function(a,b){return a-b;});
+  ids.forEach(function(id){rows[id]=used.indexOf(rows[id]);});
+  return{rows:rows,count:used.length};}
+/* households (or partner groups) used as layout units */
+function units(doc,ids,rows){var u=finder(),byKey={},list=[];
+  ids.forEach(function(id){var p=doc.people[id];u.find(id);if(!p.house)p.partners.forEach(function(q){var o=doc.people[q];if(o&&!o.house&&ids.indexOf(q)>=0&&(!rows||rows[q]===rows[id]))u.join(id,q);});});
+  ids.forEach(function(id){var p=doc.people[id],h=p.house&&doc.houses[p.house]?p.house:null,k=(h?'h'+h:'p'+u.find(id))+(rows?'@'+rows[id]:'');
+    if(!byKey[k])list.push(byKey[k]={id:h?k:null,house:h,row:rows?rows[id]:0,m:[]});byKey[k].m.push(id);});
+  list.forEach(function(x){if(!x.id)x.id='p'+x.m.slice().sort()[0]+(rows?'@'+x.row:'');});
+  return list;}
+
+/* ---- walking the chain ---- */
+function links(doc,id,dir,group){var found={},order=[];Object.keys(doc.events).forEach(function(k){var e=doc.events[k];if(group&&group!=='all'&&groupOf(e)!==group)return;if(!doc.people[e.person])return;
+    e.roles.forEach(function(r){if(!r.who||!doc.people[r.who]||r.who===e.person||isOfficiant(e,r))return;var other=dir==='up'?(e.person===id?r.who:null):(r.who===id?e.person:null);if(!other)return;
+      if(!found[other]){found[other]=[];order.push(other);}found[other].push({ev:k,role:r});});});
+  order.sort(function(a,b){var y=function(o){var d=doc.events[found[o][0].ev].date;return d?year(d.lo):9999;};return y(a)-y(b)||doc.people[a].name.localeCompare(doc.people[b].name);});
+  return order.map(function(o){return{id:o,via:found[o]};});}
+/* breadth first with a visited set; expanded[id] opens one more level past depth */
+function walk(doc,id,dir,depth,group,expanded){var seen={},root_={id:id,kids:[]},q=[[root_,0]];seen[id]=1;
+  while(q.length){var it=q.shift(),node=it[0],d=it[1],ls=links(doc,node.id,dir,group);
+    if(d>=depth&&!(expanded&&expanded[dir+node.id])){node.more=ls.length>0;continue;}
+    ls.forEach(function(l){var k={id:l.id,via:l.via,kids:[],seen:!!seen[l.id]};node.kids.push(k);if(!seen[l.id]){seen[l.id]=1;q.push([k,d+1]);}});}
+  return root_;}
+function shortestPath(doc,a,b){if(!doc.people[a]||!doc.people[b])return null;var adj={};
+  var add=function(x,y,s){(adj[x]=adj[x]||[]).push({to:y,step:s});};
+  Object.keys(doc.events).forEach(function(k){var e=doc.events[k];e.roles.forEach(function(r){if(!r.who||!doc.people[r.who]||!doc.people[e.person]||r.who===e.person||isOfficiant(e,r))return;
+    var s={type:'stood',who:r.who,person:e.person,ev:k,role:r};add(r.who,e.person,s);add(e.person,r.who,s);});});
+  Object.keys(doc.people).forEach(function(id){var p=doc.people[id];p.parents.forEach(function(q){if(!doc.people[q])return;var s={type:'parent',who:q,person:id};add(q,id,s);add(id,q,s);});
+    p.partners.forEach(function(q){if(!doc.people[q])return;var s={type:'partner',who:id,person:q};add(id,q,s);add(q,id,s);});});
+  var prev={},q=[a];prev[a]={};
+  while(q.length){var x=q.shift();if(x===b)break;(adj[x]||[]).forEach(function(e){if(!has(prev,e.to)){prev[e.to]={from:x,step:e.step};q.push(e.to);}});}
+  if(!has(prev,b))return null;var out=[],c=b;while(c!==a){out.unshift(prev[c].step);c=prev[c].from;}return out;}
+function stepText(doc,s){var n=function(i){return doc.people[i].name;};
+  if(s.type==='parent')return n(s.who)+' is a parent of '+n(s.person)+'.';
+  if(s.type==='partner')return n(s.who)+' and '+n(s.person)+' are partners.';
+  var e=doc.events[s.ev];return n(s.who)+' stood with '+n(s.person)+' ('+msLabel(e)+', '+dateText(e.date)+': '+roleLabel(e,s.role)+').';}
+
+/* ---- notes, not rules ---- */
+var ASK=' Ask your own clergy.';
+function notes(doc,ev){var out=[],p=doc.people[ev.person];if(!p)return out;
+  var who=ev.roles.filter(function(r){return r.who&&doc.people[r.who];}),cat=ev.tradition==='catholic',bap=ev.type==='baptism';
+  if(who.some(function(r){return r.who===ev.person;}))out.push({id:'self',block:true,text:'Someone cannot stand with themselves. Check the name.'});
+  var sp=who.filter(function(r){return r.role==='godmother'||r.role==='godfather'||r.role==='sponsor';});
+  if(cat&&(bap||ev.type==='confirmation')&&sp.some(function(r){return p.parents.indexOf(r.who)>=0;}))out.push({id:'parent',text:'Catholic practice does not have a parent as sponsor (canon 874).'+ASK});
+  if(cat&&bap){var gm=sp.filter(function(r){return r.role==='godmother';}).length,gf=sp.filter(function(r){return r.role==='godfather';}).length;
+    if(gm>1||gf>1||sp.length>2)out.push({id:'two',text:'Catholic practice is one godparent, or one man and one woman (canon 873). Others may have been witnesses.'+ASK});}
+  if(bap&&Object.keys(doc.events).some(function(k){var o=doc.events[k];return k!==ev.id&&o.person===ev.person&&o.type==='baptism';}))out.push({id:'again',text:'They already have a baptism on record. If they were received or confirmed later, add that instead?'+ASK});
+  if(groupOf(ev)!=='named'){var d=ev.date,odd=false;
+    if(d&&p.birth&&year(d.hi)<year(p.birth.lo))odd=true;
+    if(d&&p.death&&year(d.lo)>year(p.death.hi))odd=true;
+    if(d)who.forEach(function(r){var s=doc.people[r.who];if(s.birth&&year(s.birth.lo)>year(d.hi))odd=true;});
+    if(odd)out.push({id:'years',text:'Check these years.'+ASK});}
+  return out;}
+/* Catholic confirmation: offer a baptism godparent first */
+function suggestSponsors(doc,personId){var out=[];Object.keys(doc.events).forEach(function(k){var e=doc.events[k];if(e.person===personId&&e.tradition==='catholic'&&e.type==='baptism')e.roles.forEach(function(r){if((r.role==='godmother'||r.role==='godfather')&&r.who&&doc.people[r.who])out.push(r.who);});});return out;}
+
+/* ---- cleaning imported data ---- */
+function str(v,n){return typeof v==='string'?v.replace(/[\u0000-\u0008\u000b-\u001f]/g,'').slice(0,n||200):'';}
+var SAFE=/^[A-Za-z0-9_-]{1,40}$/;
+function okId(v){return typeof v==='string'&&SAFE.test(v)&&!(v in Object.prototype)&&v!=='__proto__';}
+function idList(v){return Array.isArray(v)?v.filter(okId).slice(0,40):[];}
+function num(v){return typeof v==='number'&&isFinite(v)?v:0;}
+function sanitize(o){
+  if(!o||typeof o!=='object'||o.v!==1||!o.people||typeof o.people!=='object')throw new Error('This is not a Faith Lineage file.');
+  var d=emptyDoc(str(o.name,80)||'Opened chart');if(okId(o.id))d.id=o.id;d.updatedAt=num(o.updatedAt);
+  var pk=Object.keys(o.people);if(pk.length>2000)throw new Error('This file has more than 2,000 people.');
+  var hs=o.houses||{};Object.keys(hs).slice(0,2000).forEach(function(k){if(okId(k)&&hs[k])d.houses[k]={id:k,label:str(hs[k].label,60),updatedAt:num(hs[k].updatedAt)};});
+  pk.forEach(function(k){var p=o.people[k];if(!okId(k)||!p||!str(p.name))return;d.people[k]={id:k,name:str(p.name,60),birth:cleanDate(p.birth),death:cleanDate(p.death),status:['living','died'].indexOf(p.status)>=0?p.status:'unknown',house:okId(p.house)&&d.houses[p.house]?p.house:null,parents:idList(p.parents),partners:idList(p.partners),row:typeof p.row==='number'&&Math.abs(p.row)<20?Math.round(p.row):null,note:str(p.note,1000),updatedAt:num(p.updatedAt)};});
+  var ev=o.events||{};Object.keys(ev).slice(0,10000).forEach(function(k){var e=ev[k];if(!okId(k)||!e||!has(d.people,e.person))return;
+    d.events[k]={id:k,person:e.person,tradition:str(e.tradition,30),type:str(e.type,30),label:str(e.label,60),date:cleanDate(e.date),place:str(e.place,100),note:str(e.note,1000),
+      roles:(Array.isArray(e.roles)?e.roles.slice(0,40):[]).map(function(r){r=r||{};return{who:okId(r.who)&&has(d.people,r.who)?r.who:null,group:str(r.group,60),role:str(r.role,30),label:str(r.label,60)};}),updatedAt:num(e.updatedAt)};});
+  var tb=o.tombs||{};Object.keys(tb).slice(0,20000).forEach(function(k){if(okId(k))d.tombs[k]=num(tb[k]);});
+  d.me=okId(o.me)&&has(d.people,o.me)?o.me:null;
+  prune(d);return d;}
+/* drop links that point at nothing; make partner links two-way */
+function prune(d){Object.keys(d.people).forEach(function(id){var p=d.people[id];var f=function(q,i,a){return q!==id&&has(d.people,q)&&a.indexOf(q)===i;};p.parents=p.parents.filter(f);p.partners=p.partners.filter(f);});
+  Object.keys(d.people).forEach(function(id){d.people[id].partners.forEach(function(q){if(d.people[q].partners.indexOf(id)<0)d.people[q].partners.push(id);});});
+  Object.keys(d.events).forEach(function(k){var e=d.events[k];if(!has(d.people,e.person)){delete d.events[k];return;}e.roles=e.roles.filter(function(r){return(r.who&&has(d.people,r.who))||r.group;});});
+  if(d.me&&!has(d.people,d.me))d.me=null;return d;}
+
+/* ---- merge ---- */
+function norm(s){return String(s).normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[\s.,'"`()\-_\u2019\u02bc\u02bf\u02be]/g,'');}
+function first(s){return norm(String(s).trim().split(/\s+/)[0]||'');}
+function overlap(a,b){return!a||!b||(year(a.lo)<=year(b.hi)&&year(b.lo)<=year(a.hi));}
+function neighbours(d,id){var s={},p=d.people[id];p.parents.concat(p.partners).forEach(function(q){s[q]=1;});
+  Object.keys(d.people).forEach(function(k){if(d.people[k].parents.indexOf(id)>=0)s[k]=1;});
+  Object.keys(d.events).forEach(function(k){var e=d.events[k];e.roles.forEach(function(r){if(!r.who)return;if(r.who===id)s[e.person]=1;if(e.person===id)s[r.who]=1;});});
+  delete s[id];return Object.keys(s);}
+/* suggestions only; every one is confirmed by the user */
+function matchPeople(a,b){
+  var bn=Object.keys(b.people).filter(function(k){return!has(a.people,k)&&!has(a.tombs,k);}),an=Object.keys(a.people).filter(function(k){return!has(b.people,k);});
+  var out=[],usedA={},map={};Object.keys(b.people).forEach(function(k){if(has(a.people,k))map[k]=k;});
+  var byName={};an.forEach(function(k){var n=norm(a.people[k].name);(byName[n]=byName[n]||[]).push(k);});
+  bn.forEach(function(k){var p=b.people[k];(byName[norm(p.name)]||[]).some(function(j){if(usedA[j]||!overlap(a.people[j].birth,p.birth))return false;usedA[j]=1;map[k]=j;out.push({a:j,b:k,why:'same name'});return true;});});
+  var again=true;while(again){again=false;bn.forEach(function(k){if(map[k])return;var p=b.people[k],nb=neighbours(b,k);an.some(function(j){if(usedA[j]||first(a.people[j].name)!==first(p.name)||!overlap(a.people[j].birth,p.birth))return false;
+      var na=neighbours(a,j),n=nb.filter(function(q){return map[q]&&na.indexOf(map[q])>=0;}).length;if(n<2)return false;usedA[j]=1;map[k]=j;out.push({a:j,b:k,why:'same first name and '+n+' shared people'});again=true;return true;});});}
+  return out;}
+function newer(x,y){if(!x)return y;if(!y)return x;if((x.updatedAt||0)!==(y.updatedAt||0))return x.updatedAt>y.updatedAt?x:y;return JSON.stringify(x)>=JSON.stringify(y)?x:y;}
+/* same: {bId: aId} for pairs the user confirmed */
+function mergeDocs(a,b,same){
+  same=same||{};var out=JSON.parse(JSON.stringify(a)),B=JSON.parse(JSON.stringify(b)),check=[],added=0,combined=0;
+  var mp=function(i){return i&&has(same,i)?same[i]:i;};
+  var hmap={};var label={};Object.keys(out.houses).forEach(function(k){label[norm(out.houses[k].label)]=k;});
+  Object.keys(B.houses).forEach(function(k){if(!out.houses[k]&&label[norm(B.houses[k].label)])hmap[k]=label[norm(B.houses[k].label)];else out.houses[k]=newer(out.houses[k],B.houses[k]);});
+  Object.keys(B.tombs).forEach(function(k){out.tombs[k]=Math.max(out.tombs[k]||0,B.tombs[k]);});
+  Object.keys(B.people).forEach(function(k){var p=B.people[k],t=mp(k);p.parents=p.parents.map(mp);p.partners=p.partners.map(mp);if(hmap[p.house])p.house=hmap[p.house];
+    var mine=out.people[t];if(!mine){p.id=t;out.people[t]=p;added++;return;}
+    var uni=function(x,y){return x.concat(y.filter(function(v){return x.indexOf(v)<0;}));};
+    var win;if(t===k){win=newer(mine,p);win=JSON.parse(JSON.stringify(win));}
+    else{win=JSON.parse(JSON.stringify(mine));['birth','death','house','row','note'].forEach(function(f){if(!win[f]&&p[f])win[f]=p[f];});
+      if(win.status==='unknown')win.status=p.status;win.parents=uni(mine.parents,p.parents);win.partners=uni(mine.partners,p.partners);
+      if(mine.birth&&p.birth&&dateText(mine.birth)!==dateText(p.birth))check.push(win.name+': birth '+dateText(mine.birth)+' kept; the file says '+dateText(p.birth)+'.');
+      combined++;}
+    out.people[t]=win;});
+  var roleKey=function(r){return(r.who||'g:'+r.group)+'|'+r.role+'|'+r.label;};
+  var join=function(x,y){var seen={};x.roles.forEach(function(r){seen[roleKey(r)]=1;});y.roles.forEach(function(r){if(!seen[roleKey(r)]){seen[roleKey(r)]=1;x.roles.push(r);}});};
+  Object.keys(out.events).forEach(function(k){var e=out.events[k];e.person=mp(e.person);e.roles.forEach(function(r){r.who=mp(r.who);});});
+  Object.keys(B.events).forEach(function(k){var e=B.events[k];e.person=mp(e.person);e.roles.forEach(function(r){r.who=mp(r.who);});
+    if(out.events[k]){var w=newer(out.events[k],e);out.events[k]=w;return;}
+    var once=T.milestone(e.tradition,e.type).once,hit=null;
+    Object.keys(out.events).some(function(j){var o=out.events[j];if(o.person!==e.person||o.type!==e.type||o.tradition!==e.tradition)return false;
+      var shared=e.roles.some(function(r){return o.roles.some(function(q){return roleKey(q)===roleKey(r);});});
+      if(once||(overlap(o.date,e.date)&&(shared||!o.roles.length||!e.roles.length))){hit=o;return true;}return false;});
+    if(!hit){out.events[k]=e;added++;return;}
+    if(hit.date&&e.date&&!overlap(hit.date,e.date))check.push(out.people[hit.person].name+': '+msLabel(hit)+' '+dateText(hit.date)+' kept; the file says '+dateText(e.date)+'.');
+    var before=hit.roles.length;if(!hit.date)hit.date=e.date;if(!hit.place)hit.place=e.place;if(!hit.note)hit.note=e.note;join(hit,e);if(hit.roles.length>before)combined++;});
+  ['people','houses','events'].forEach(function(t){Object.keys(out[t]).forEach(function(k){if(out.tombs[k]&&out.tombs[k]>=(out[t][k].updatedAt||0))delete out[t][k];});});
+  prune(out);if(!out.me&&B.me)out.me=has(out.people,mp(B.me))?mp(B.me):null;out.updatedAt=Math.max(a.updatedAt||0,b.updatedAt||0);
+  return{doc:out,added:added,combined:combined,check:check};}
+
+/* ---- export: mode full | initials | hidden ---- */
+function initials(n){return n.trim().split(/\s+/).map(function(w){return Array.from(w)[0].toUpperCase()+'.';}).join('').slice(0,12);}
+function exportDoc(doc,mode){
+  if(mode==='full')return JSON.parse(JSON.stringify(doc));
+  var out=emptyDoc('Faith Lineage'),map={},n=0,hn=0;out.updatedAt=0;
+  var id=function(k){return map[k]||(map[k]=newId());};
+  var yr=function(d){if(!d)return null;if(d.kind==='exact')return{lo:d.lo.slice(0,4),hi:d.hi.slice(0,4),kind:'year'};return{lo:d.lo.slice(0,4),hi:d.hi.slice(0,4),kind:d.kind};};
+  Object.keys(doc.houses).forEach(function(k){out.houses[id(k)]={id:id(k),label:'Household '+(++hn),updatedAt:0};});
+  Object.keys(doc.people).forEach(function(k){var p=doc.people[k];n++;out.people[id(k)]={id:id(k),name:mode==='hidden'?'Person '+n:initials(p.name),birth:yr(p.birth),death:yr(p.death),status:p.status,house:p.house&&doc.houses[p.house]?id(p.house):null,parents:p.parents.map(id),partners:p.partners.map(id),row:p.row,note:'',updatedAt:0};});
+  Object.keys(doc.events).forEach(function(k){var e=doc.events[k],ms=T.milestone(e.tradition,e.type),known=T.PACKS.some(function(q){return q.id===e.tradition;})&&ms.label!=='Milestone';
+    var t=known?e.tradition:'none',y=known?e.type:'other';
+    out.events[id(k)]={id:id(k),person:id(e.person),tradition:t,type:y,label:'',date:yr(e.date),place:'',note:'',updatedAt:0,
+      roles:e.roles.map(function(r){var def=T.roleDef(e.tradition,e.type,r.role),std=ms.roles.some(function(x){return x[0]===r.role;});return{who:r.who?id(r.who):null,group:r.group&&def.flags.indexOf('g')>=0?def.label:'',role:std?r.role:'free',label:''};}).filter(function(r){return r.who||r.group;})};});
+  out.me=doc.me&&map[doc.me]?map[doc.me]:null;return out;}
+
+var api={newId:newId,emptyDoc:emptyDoc,newPerson:newPerson,cleanDate:cleanDate,makeDate:makeDate,dateText:dateText,uncertain:uncertain,span:span,datePos:datePos,year:year,sliderState:sliderState,lifeline:lifeline,
+isOfficiant:isOfficiant,groupOf:groupOf,msLabel:msLabel,roleLabel:roleLabel,threads:threads,circle:circle,levels:levels,wouldLoop:wouldLoop,assignRows:assignRows,units:units,links:links,walk:walk,shortestPath:shortestPath,stepText:stepText,
+notes:notes,suggestSponsors:suggestSponsors,sanitize:sanitize,prune:prune,norm:norm,matchPeople:matchPeople,mergeDocs:mergeDocs,initials:initials,exportDoc:exportDoc};
+if(typeof module!=='undefined')module.exports=api;else root.FLCore=api;
+})(typeof window!=='undefined'?window:globalThis);
+</script>
+<script id="fl-demo">
+/* Sample chart. Every person here is invented. */
+(function(root){
+'use strict';
+var C=typeof module!=='undefined'?require('./core.js'):root.FLCore;
+function sample(){
+  var d=C.emptyDoc('Sample');d.sample=true;d.id='sample';var t=1;
+  var H={ash:'Ashby',bel:'Bellamy',cor:'Corwin',del:'Delgado',eve:'Levin',far:'Farouk',gra:'Grafton'};
+  Object.keys(H).forEach(function(k){d.houses[k]={id:k,label:H[k]+' household',updatedAt:t};});
+  function yr(v){if(v===null||v===undefined)return null;var s=String(v);if(s.charAt(0)==='~')return C.makeDate('about',s.slice(1));if(s.indexOf('-')>0)return C.makeDate('range',s.split('-')[0],s.split('-')[1]);return C.makeDate('year',s);}
+  function p(id,name,house,birth,o){o=o||{};d.people[id]={id:id,name:name,birth:yr(birth),death:yr(o.died),status:o.died?'died':(o.status||'living'),house:house,parents:o.parents||[],partners:o.partners||[],row:null,note:o.note||'',updatedAt:t};}
+  p('walt','Gordon','ash',1940,{died:2016,partners:['bea']});p('bea','Beatrix','ash',1943,{partners:['walt']});
+  p('hugh','Alden','bel',1938,{died:2008,partners:['june']});p('june','Winifred','bel','~1942',{partners:['hugh']});
+  p('rafa','Rafael','del',1941,{died:2019,partners:['ines']});p('ines','Marisol','del',1945,{partners:['rafa']});
+  p('saul','Saul','eve',1929,{died:1991,partners:['miri']});p('miri','Miriam','eve',1933,{died:2004,partners:['saul']});
+  p('dan','Dominic','ash',1966,{parents:['walt','bea'],partners:['clare']});p('clare','Clarice','ash',1968,{parents:['hugh','june'],partners:['dan']});
+  p('vera','Vera','gra',1970,{parents:['walt','bea']});
+  p('lucy','Lucinda','cor',1969,{partners:['mark']});p('mark','Marcus','cor',null,{partners:['lucy']});
+  p('luis','Mateo','del',1973,{parents:['rafa','ines']});
+  p('paul','Pascal','del',1971,{parents:['rafa','ines'],partners:['tess']});p('tess','Therese','del',1972,{partners:['paul']});
+  p('dav','Aaron','eve',1964,{parents:['saul','miri'],partners:['nora']});p('nora','Noelle','eve',1970,{partners:['dav']});
+  p('yus','Idris','far',1951,{status:'unknown'});p('ham','Hamid','far',1968);p('sam','Samira','far',1975,{partners:['kar']});p('kar','Karim','far',1973,{partners:['sam']});
+  p('ben','Benedict','ash',1996,{parents:['dan','clare']});p('maya','Mariel','ash',1999,{parents:['dan','clare']});p('jude','Julian','ash',2003,{parents:['dan','clare']});
+  p('elle','Elodie','cor',1997,{parents:['lucy','mark']});p('silas','Silas','cor',2001,{parents:['lucy','mark']});
+  p('leo','Leandro','del',2004,{parents:['paul','tess']});p('cata','Catalina','del',2000,{parents:['paul','tess']});
+  p('eli','Eli','eve',2008,{parents:['dav','nora']});p('ama','Amal','far',2006,{parents:['sam','kar']});
+  var n=0;
+  function ev(person,tradition,type,date,roles,o){o=o||{};var id='e'+(++n);d.events[id]={id:id,person:person,tradition:tradition,type:type,label:'',date:yr(date),place:o.place||'',note:o.note||'',roles:roles.map(function(r){return{who:r[0],role:r[1],group:r[2]||'',label:r[3]||''};}),updatedAt:t};}
+  function god(a,b){return[[a,'godmother'],[b,'godfather']];}
+  /* a couple with four godchildren */
+  ev('lucy','catholic','baptism',1969,god('bea','walt'));ev('mark','catholic','baptism',1971,god('bea','walt'));ev('paul','catholic','baptism',1971,god('bea','walt'));ev('luis','catholic','baptism',1973,god('bea','walt'));
+  ev('dan','catholic','baptism',1966,god('ines','rafa'));
+  ev('vera','catholic','baptism',1970,god('june','hugh'));
+  /* baptized in another church, confirmed with her husband as sponsor */
+  ev('clare','lutheran','baptism',1968,[[null,'congregation','the congregation']]);
+  ev('clare','catholic','reception',1994,[['dan','sponsor']]);
+  /* three step chain */
+  ev('lucy','catholic','confirmation',1983,[['vera','sponsor']]);ev('elle','catholic','confirmation',2012,[['lucy','sponsor']]);
+  ev('ben','catholic','confirmation',2010,[['luis','sponsor']]);
+  /* sponsored each other at different milestones */
+  ev('paul','catholic','confirmation',1986,[['vera','sponsor']]);ev('cata','catholic','baptism',2000,[['vera','godmother']]);ev('vera','catholic','confirmation',1998,[['paul','sponsor']]);
+  ev('ben','catholic','baptism',1996,god('lucy','mark'));ev('maya','catholic','baptism',1999,god('vera','luis'));ev('jude','catholic','baptism',2003,god('tess','paul'));
+  ev('elle','catholic','baptism',1997,god('clare','dan'));ev('silas','catholic','baptism','2001-2003',god('vera','paul'));
+  ev('leo','catholic','baptism',null,god('vera','luis'));
+  ev('maya','catholic','confirmation',null,[['vera','sponsor']]);
+  /* interfaith household */
+  ev('eli','jewish','brit',2008,[['dav','sandek'],['vera','honorary']]);
+  ev('eli','jewish','namedfor',2008,[['saul','namesake']]);
+  /* a chain of three teachers */
+  ev('ham','muslim','ijazah','~1992',[['yus','teacher']],{note:'Hafs from Asim'});
+  ev('sam','muslim','ijazah',2004,[['ham','teacher']],{note:'Hafs from Asim'});
+  ev('ama','muslim','ijazah',2021,[['sam','teacher']],{note:'Hafs from Asim'});
+  ev('ama','muslim','newborn',2006,[['ham','adhan'],['kar','aqiqah']]);
+  d.me='vera';d.updatedAt=t;return C.prune(d);
+}
+var api={sample:sample};
+if(typeof module!=='undefined')module.exports=api;else root.FLDemo=api;
+})(typeof window!=='undefined'?window:globalThis);
+</script>
+<script id="fl-views">
+/* Faith Lineage pictures: Weave and Timeline as SVG strings, used on screen and for posters. */
+(function(root){
+'use strict';
+var C=root.FLCore,T=root.FLTrad,L=root.FLLayout;
+var THEMES={
+dark:{key:'dark',bg:'#10162a',cap:'#1b2440',capline:'#38456b',ink:'#eef1fa',dim:'#9aa6c6',parent:'#6d7897',node:'#cdd6ee',nodeink:'#141a2c',life:'#8792b3',grid:'#27314f'},
+light:{key:'light',bg:'#fbfaf6',cap:'#f0ede3',capline:'#cfc8b4',ink:'#1d2233',dim:'#56607c',parent:'#8a91a6',node:'#33405f',nodeink:'#ffffff',life:'#6b7390',grid:'#e4e0d3'}};
+var FONT='system-ui,-apple-system,Segoe UI,Arial,sans-serif',CH=76,PAD=12;
+var ctx=null;
+function measure(t,weight,size){if(!ctx)ctx=document.createElement('canvas').getContext('2d');ctx.font=(weight||600)+' '+(size||14)+'px '+FONT;return ctx.measureText(t).width;}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c];});}
+function short(n){var a=Array.from(n);return a.length>14?a.slice(0,13).join('')+'\u2026':n;}
+function color(th,g){return T.GROUPS[g][th.key];}
+function dash(g){var d=T.GROUPS[g].dash;return d?' stroke-dasharray="'+d+'"'+(g==='named'||g==='other'?' stroke-linecap="round"':''):'';}
+function r2(v){return Math.round(v*10)/10;}
+function text(x,y,t,o){o=o||{};return'<text x="'+r2(x)+'" y="'+r2(y)+'" font-size="'+(o.s||14)+'" fill="'+o.f+'" text-anchor="'+(o.a||'middle')+'"'+(o.w?' font-weight="'+o.w+'"':'')+(o.c?' class="'+o.c+'"':'')+'>'+esc(t)+'</text>';}
+function houseName(doc,u){return u.house&&doc.houses[u.house]?doc.houses[u.house].label:'Household';}
+function labelsFor(doc,nameOf){var count={},out={};Object.keys(doc.people).forEach(function(id){var s=short(nameOf(id));count[s]=(count[s]||0)+1;});
+  Object.keys(doc.people).forEach(function(id){var p=doc.people[id],s=short(nameOf(id)),sub='';if(count[s]>1)sub=p.birth?C.dateText(p.birth):(p.house&&doc.houses[p.house]?short(doc.houses[p.house].label):'');out[id]={name:s,sub:sub};});return out;}
+
+/* ---------- Weave: layout once, geometry, then draw at any interpolation ---------- */
+function weaveModel(doc,opt){
+  var ids=Object.keys(doc.people),rows=C.assignRows(doc),us=C.units(doc,ids,rows.rows),th=C.threads(doc,{officiants:opt.officiants});
+  var big=ids.length>60&&!opt.openAll,node={},collapsed={},lu=[];
+  us.forEach(function(u){var c=big&&u.house&&u.m.length>1&&!opt.opened[u.id]&&u.m.indexOf(opt.keep)<0;
+    if(c){collapsed[u.id]=u;u.m.forEach(function(p){node[p]=u.id;});lu.push({id:u.id,row:u.row,m:[u.id]});}
+    else{u.m.forEach(function(p){node[p]=p;});lu.push({id:u.id,row:u.row,m:u.m.slice()});}});
+  var merged={},threads=[];
+  th.forEach(function(t){var from=t.from.map(function(p){return node[p];}).filter(function(v,i,a){return a.indexOf(v)===i;}).sort(),to=node[t.to];
+    from=from.filter(function(f){return f!==to;});if(!from.length)return;
+    var anyC=collapsed[to]||from.some(function(f){return collapsed[f];}),k=anyC?from.join(',')+'>'+to+'|'+t.group:t.ev;
+    if(merged[k]){merged[k].evs.push(t.ev);merged[k].people=merged[k].people.concat(t.from,[t.to]);}
+    else threads.push(merged[k]={from:from,to:to,group:t.group,evs:[t.ev],people:t.from.concat([t.to]),thin:t.thin});});
+  var parents=[],seenP={};
+  ids.forEach(function(c){var by={};doc.people[c].parents.forEach(function(p){if(!doc.people[p])return;var u=us.filter(function(x){return x.m.indexOf(p)>=0;})[0];(by[u.id]=by[u.id]||[]).push(node[p]);});
+    Object.keys(by).forEach(function(k){var from=by[k].filter(function(v,i,a){return a.indexOf(v)===i;}),key=from.join()+'>'+node[c];if(seenP[key]||from.indexOf(node[c])>=0)return;seenP[key]=1;parents.push({from:from,to:node[c],unit:k});});});
+  var g={rows:Math.max(1,rows.count),units:lu,threads:threads,parents:parents};
+  return{g:g,threads:threads,parents:parents,collapsed:collapsed,node:node,units:us,rows:rows};}
+function weaveLayout(model,opt){return L.orderWeave(model.g,{budget:300,maxStarts:60,seed:opt.seed||7,start:opt.start||null,now:function(){return performance.now();}});}
+
+function weaveGeo(doc,model,order,nameOf){
+  var labels=labelsFor(doc,nameOf),slot={};
+  Object.keys(model.node).forEach(function(p){var n=model.node[p];if(n===p){var l=labels[p];slot[p]=Math.max(72,measure(l.name)+14,l.sub?measure(l.sub,400,11)+14:0);}});
+  var clab={};Object.keys(model.collapsed).forEach(function(k){var u=model.collapsed[k];var n=short(houseName(doc,u));clab[k]={name:n,sub:u.m.length+' people'};slot[k]=Math.max(84,measure(n)+18);});
+  var rowsW=order.rows.map(function(l){return l.reduce(function(a,u){return a+(u.dummy?24:u.m.reduce(function(s,m){return s+slot[m];},0)+2*PAD);},0)+28*Math.max(0,l.length-1);});
+  var W=Math.max.apply(null,rowsW.concat([320]))+100,x={},caps=[],rowOf={};
+  order.rows.forEach(function(l,r){var w=rowsW[r]-28*Math.max(0,l.length-1),gap=l.length>1?(W-100-w)/(l.length-1):0,cx=70;
+    if(l.length<2||gap>180){gap=Math.min(180,gap);var total=w+gap*Math.max(0,l.length-1);cx=Math.max(70,(W-total)/2);}
+    l.forEach(function(u){if(u.dummy){x[u.m[0]]=cx+12;rowOf[u.m[0]]=r;cx+=24+gap;return;}var ww=2*PAD;u.m.forEach(function(m){x[m]=cx+ww-PAD+slot[m]/2;rowOf[m]=r;ww+=slot[m];});
+      caps.push({id:u.id,x:cx,w:ww,row:r,m:u.m});cx+=ww+gap;});});
+  var GB=L.buildGraph(model.g),name=[],chain={};Object.keys(GB.ix).forEach(function(k){name[GB.ix[k]]=k;});
+  var next={};GB.E.forEach(function(e){if(name[e[1]].charAt(0)==='~')next[name[e[1]]]=name[e[2]];});
+  GB.E.forEach(function(e){var a=name[e[1]],b=name[e[2]];if(a.charAt(0)==='~'||b.charAt(0)!=='~')return;var list=[],c=b;while(c&&c.charAt(0)==='~'){list.push(c);c=next[c];}chain[a+'>'+c]=list;chain[c+'>'+a]=list.slice().reverse();});
+  return{x:x,caps:caps,rowOf:rowOf,W:W,nrows:order.rows.length,chain:chain,slot:slot,labels:labels,clab:clab};}
+
+function weaveDraw(doc,model,geo,x,th,opt){
+  var rowOf=geo.rowOf,nr=geo.nrows,i,knots={},arcs=[],inc={},threads=model.threads;
+  var mean=function(a){return a.reduce(function(s,m){return s+x[m];},0)/a.length;};
+  threads.forEach(function(t,i){t._i=i;(inc[t.to]=inc[t.to]||[]).push(t);});
+  var port={};Object.keys(inc).forEach(function(n){var l=inc[n].sort(function(a,b){return mean(a.from)-mean(b.from);}),sp=l.length>1?Math.min(15,(geo.slot[n]-12)/(l.length-1)):0;l.forEach(function(t,k){port[t._i]=x[n]+(k-(l.length-1)/2)*sp;});});
+  threads.forEach(function(t){var r=rowOf[t.from[0]];
+    t.knot=null;if(t.from.length>1&&t.from.every(function(f){return rowOf[f]===r;})&&rowOf[t.to]!==r){var dir=rowOf[t.to]>r?1:-1,k=t.from.join()+'@'+dir;
+      var kn=knots[k]||(knots[k]={from:t.from,row:r,dir:dir,a:Math.min.apply(null,t.from.map(function(m){return x[m];}))-8,b:Math.max.apply(null,t.from.map(function(m){return x[m];}))+8,x:mean(t.from),evs:[],groups:{},people:[]});
+      kn.evs=kn.evs.concat(t.evs);kn.people=kn.people.concat(t.people);(kn.groups[t.group]=kn.groups[t.group]||[]).push.apply(kn.groups[t.group],t.evs);t.knot=kn;}
+    t.from.forEach(function(f){if(rowOf[f]===rowOf[t.to])arcs.push({t:t,f:f,a:Math.min(x[f],port[t._i]),b:Math.max(x[f],port[t._i]),row:rowOf[f]});});});
+  var below=[],above=[];for(i=0;i<nr;i++){var kl=Object.keys(knots).map(function(k){return knots[k];}).filter(function(k){return k.row===i;});
+    ['1','-1'].forEach(function(d){var l=kl.filter(function(k){return String(k.dir)===d;});var lanes=L.packLanes(l,6);l.sort(function(a,b){return a.x-b.x;}).forEach(function(k,j){var g=0;while(g++<400&&l.slice(0,j).some(function(o){return Math.abs(o.x-k.x)<26;}))k.x+=26;});if(d==='1')below[i]=lanes;});
+    above[i]=L.packLanes(arcs.filter(function(a){return a.row===i;}),4);}
+  var rowY=[],y=20;for(i=0;i<nr;i++){y+=30+(above[i]?above[i]*18+26:10);rowY[i]=y;y+=CH+Math.max(i<nr-1?190:30,(below[i]||0)*18+170*(i<nr-1?1:0)+30);}
+  var H=y,out=[];
+  var bot=function(n){return rowY[rowOf[n]]+CH;},top=function(n){return rowY[rowOf[n]];};
+  function route(px,py,qx,qy,chainKey,dir){var pts=(geo.chain[chainKey]||[]),d='M'+r2(px)+' '+r2(py),cx=px,cy=py;
+    pts.forEach(function(dn){var dx=x[dn],y1=dir>0?top(dn):bot(dn),y2=dir>0?bot(dn):top(dn),m=(y1-cy)*0.55;d+='C'+r2(cx)+' '+r2(cy+m)+' '+r2(dx)+' '+r2(y1-m)+' '+r2(dx)+' '+r2(y1)+'L'+r2(dx)+' '+r2(y2);cx=dx;cy=y2;});
+    var k=(qy-cy)*0.55;return d+'C'+r2(cx)+' '+r2(cy+k)+' '+r2(qx)+' '+r2(qy-k)+' '+r2(qx)+' '+r2(qy);}
+  function path(d,g,w,cls){return'<path d="'+d+'" fill="none" stroke="'+color(th,g)+'" stroke-width="'+w+'"'+dash(g)+(cls?' class="'+cls+'"':'')+'/>';}
+  function hit(d){return'<path d="'+d+'" fill="none" stroke="transparent" stroke-width="16" class="hit"/>';}
+  if(opt.parentLines){var pl='';model.parents.forEach(function(p){var cap=geo.caps.filter(function(c){return p.from.every(function(f){return c.m.indexOf(f)>=0;});})[0];if(!cap||rowOf[p.to]===cap.row)return;
+      var a=mean(p.from),dir=rowOf[p.to]>cap.row?1:-1,y1=dir>0?rowY[cap.row]+CH:rowY[cap.row];
+      pl+='<path class="par" data-p="'+p.from.concat([p.to]).join(' ')+'" d="'+route(a,y1,x[p.to],dir>0?top(p.to):bot(p.to),p.from[0]+'>'+p.to,dir)+'" fill="none" stroke="'+th.parent+'" stroke-width="1.3" opacity=".55"/>';});out.push(pl);}
+  geo.caps.forEach(function(c){var x0=c.x+(c.m.reduce(function(s,m){return s+x[m]-geo.x[m];},0)/c.m.length),col=model.collapsed[c.id];
+    out.push('<rect class="cap'+(col?' coll':'')+'" data-u="'+esc(c.id)+'" x="'+r2(x0)+'" y="'+rowY[c.row]+'" width="'+r2(c.w)+'" height="'+CH+'" rx="22" fill="'+th.cap+'" stroke="'+th.capline+'"'+(col?' stroke-width="2"':'')+'/>');
+    var hu=!col&&model.units.filter(function(u){return u.id===c.id;})[0];if(hu&&hu.house&&doc.houses[hu.house])out.push(text(x0+c.w/2,rowY[c.row]+CH-8,short(doc.houses[hu.house].label.replace(/ household$/i,'')),{s:20,w:700,f:th.ink,c:'farlab'}));});
+  Object.keys(knots).forEach(function(k){var n=knots[k];n.y=(n.dir>0?rowY[n.row]+CH:rowY[n.row])+n.dir*(20+(n.lane||0)*18);
+    Object.keys(n.groups).forEach(function(g){var s='<g class="th" data-ev="'+n.groups[g].join(' ')+'">';n.from.forEach(function(m){var y0=n.dir>0?bot(m):top(m);s+=path('M'+r2(x[m])+' '+y0+'C'+r2(x[m])+' '+n.y+' '+r2(n.x)+' '+y0+' '+r2(n.x)+' '+n.y,g,2.4);});
+      s+='<circle cx="'+r2(n.x)+'" cy="'+n.y+'" r="4" fill="'+th.bg+'" stroke="'+color(th,g)+'" stroke-width="2.4"/></g>';out.push(s);});});
+  threads.slice().sort(function(a,b){return String(a.to).localeCompare(String(b.to));}).forEach(function(t){
+    var bx=port[t._i],s='<g class="th" data-ev="'+t.evs.join(' ')+'" tabindex="0" role="button" aria-label="'+esc(opt.threadLabel?opt.threadLabel(t):'')+'">',w=t.thin?1.6:3.2,ends={},done={};
+    var sources=t.knot?[null]:t.from;
+    sources.forEach(function(f){var d;
+      if(f===null){var k=t.knot,qy=k.dir>0?top(t.to):bot(t.to);d=route(k.x,k.y,bx,qy,t.from[0]+'>'+t.to,k.dir);ends[qy]=1;}
+      else if(rowOf[f]===rowOf[t.to]){var a=arcs.filter(function(q){return q.t===t&&q.f===f;})[0],yy=top(t.to),ax=x[f]+(bx>x[f]?14:-14),hh=34+(a.lane||0)*22;d='M'+r2(ax)+' '+yy+'C'+r2(ax)+' '+(yy-hh)+' '+r2(bx)+' '+(yy-hh)+' '+r2(bx)+' '+yy;ends[yy]=1;}
+      else{var dir=rowOf[t.to]>rowOf[f]?1:-1,y0=dir>0?bot(f):top(f),y1=dir>0?top(t.to):bot(t.to);d=route(x[f],y0,bx,y1,f+'>'+t.to,dir);ends[y1]=1;}
+      s+=path(d,t.group,w,'ln')+hit(d);});
+    Object.keys(ends).forEach(function(yy){s+='<circle cx="'+r2(bx)+'" cy="'+yy+'" r="5.5" fill="'+color(th,t.group)+'" stroke="'+th.bg+'" stroke-width="2"/>';
+      if(t.evs.length>1)s+='<circle cx="'+r2(bx)+'" cy="'+(+yy-13)+'" r="8" fill="'+th.bg+'" stroke="'+color(th,t.group)+'"/>'+text(bx,+yy-9,String(t.evs.length),{s:11,w:700,f:th.ink});});
+    out.push(s+'</g>');});
+  var circ=opt.circle,all=[];geo.caps.forEach(function(c){c.m.forEach(function(m){all.push({m:m,row:c.row});});});
+  all.sort(function(a,b){return String(opt.nameOf(a.m)||'').localeCompare(String(opt.nameOf(b.m)||''));});
+  all.forEach(function(o){var m=o.m,yy=rowY[o.row],w=geo.slot[m],col=model.collapsed[m];
+    if(col){var lb=geo.clab[m];out.push('<g class="pp coll" data-u="'+esc(m)+'" tabindex="0" role="button" aria-label="'+esc(lb.name+', '+lb.sub+'. Open')+'"><rect x="'+r2(x[m]-w/2)+'" y="'+yy+'" width="'+r2(w)+'" height="'+CH+'" fill="transparent"/>'+text(x[m],yy+28,lb.name,{w:600,f:th.ink,c:'hl'})+text(x[m],yy+52,lb.sub,{s:12,f:th.dim,c:'nm'})+'</g>');return;}
+    var p=doc.people[m],l=geo.labels[m],n=circ[m]||0,cy=yy+(l.sub?56:50),rad=11+Math.min(7,n*1.4);
+    var s='<g class="pp" data-p="'+m+'" tabindex="0" role="button" aria-label="'+esc(opt.nameOf(m)+', stood with '+n)+'"><title>'+esc(opt.nameOf(m))+'</title><rect x="'+r2(x[m]-w/2)+'" y="'+yy+'" width="'+r2(w)+'" height="'+CH+'" fill="transparent"/>';
+    s+=text(x[m],yy+23,l.name,{w:600,f:th.ink,c:'nm'})+(l.sub?text(x[m],yy+37,l.sub,{s:11,f:th.dim,c:'nm'}):'');
+    s+='<circle class="nd" cx="'+r2(x[m])+'" cy="'+cy+'" r="'+r2(rad)+'" fill="'+th.node+'" stroke="'+th.node+'" stroke-width="2"/>'+(n?text(x[m],cy+5,String(n),{w:700,f:th.nodeink,c:'num'}):'');
+    if(p.status==='died'||p.death)s+='<path d="M'+r2(x[m]+rad+3)+' '+(cy-6)+'v12M'+r2(x[m]+rad-1)+' '+(cy-3)+'h8" stroke="'+th.dim+'" stroke-width="2"/>';
+    out.push(s+'</g>');});
+  var rl='';for(i=0;i<nr;i++){var yrs=[];geo.caps.forEach(function(c){if(c.row!==i)return;c.m.forEach(function(m){var us=model.collapsed[m]?model.collapsed[m].m:[m];us.forEach(function(q){var b=doc.people[q].birth;if(b)yrs.push(C.year(b.lo),C.year(b.hi));});});});
+    if(yrs.length){var a=Math.min.apply(null,yrs),b=Math.max.apply(null,yrs);rl+=text(14,rowY[i]-10,'born '+(a===b?a:a+' to '+b),{a:'start',s:12,f:th.dim,c:'rowl'});}}
+  out.push(rl);
+  return{body:out.join(''),w:geo.W,h:H};}
+
+/* ---------- Timeline ---------- */
+var orderCache={key:'',order:null};
+function timelineOrder(doc,ids,th){
+  var us=C.units(doc,ids,null),key=JSON.stringify([us.map(function(u){return u.m;}),th.map(function(t){return[t.from,t.to];})]);
+  if(orderCache.key===key)return orderCache.order;
+  var list=us.map(function(u){var b=u.m.map(function(m){return doc.people[m].birth;}).filter(Boolean);return{id:u.id,m:u.m,birth:b.length?C.year(b[0].lo):2000};});
+  var r=L.orderTimeline(list,th,{budget:400,maxStarts:12,now:function(){return performance.now();}});
+  var house={};us.forEach(function(u){u.m.forEach(function(m){house[m]=u.id;});});
+  orderCache={key:key,order:{ids:r.order||[],house:house}};return orderCache.order;}
+/* opt: ids, width (plot px to fill at zoom 1), zoom, rh, officiants, nowYear, nameOf */
+function timeline(doc,th,opt){
+  var ids=opt.ids,set={};ids.forEach(function(i){set[i]=1;});
+  var all=C.threads(doc,{officiants:opt.officiants}).filter(function(t){return set[t.to]&&t.from.every(function(f){return set[f];});});
+  var had={};all.forEach(function(t){had[t.ev]=1;});
+  Object.keys(doc.events).forEach(function(k){var e=doc.events[k];if(!had[k]&&set[e.person])all.push({ev:k,from:[],to:e.person,group:C.groupOf(e),date:e.date});});
+  var ord=timelineOrder(doc,ids,all.filter(function(t){return t.from.length;})),y={},cy=22,prev=null,rh=opt.rh;
+  ord.ids.forEach(function(p){if(prev&&ord.house[prev]!==ord.house[p])cy+=8;y[p]=cy;cy+=rh;prev=p;});var H=cy+6;
+  var dates={},years=[];all.forEach(function(t){[t.to].concat(t.from).forEach(function(p){(dates[p]=dates[p]||[]).push(t.date);});if(t.date)years.push(C.year(t.date.lo),C.year(t.date.hi));});
+  var life={};ids.forEach(function(p){life[p]=C.lifeline(doc.people[p],dates[p]||[],opt.nowYear+0.5);if(life[p].start!==null)years.push(Math.floor(life[p].start));});
+  var y0=years.length?Math.floor((Math.min.apply(null,years)-4)/10)*10:opt.nowYear-40,y1=opt.nowYear+1;
+  var und=all.filter(function(t){return!t.date&&t.from.length;}),undDots=all.filter(function(t){return!t.date&&!t.from.length;});
+  var span=function(t){var a=[t.to].concat(t.from).map(function(p){return y[p];});t.a=Math.min.apply(null,a);t.b=Math.max.apply(null,a);};all.forEach(span);
+  var spots=und.concat(undDots);var lanes=L.packLanes(spots,4),UND=spots.length?Math.max(48,lanes*16+20):0;
+  var ppy=Math.max(2,(opt.width-UND-30)/(y1-y0))*opt.zoom,X=function(v){return 10+(v-y0)*ppy;},end=X(y1),W=end+(UND?UND+20:10);
+  var s='',head='',names='',dec=ppy*10<46?20:10,d;
+  for(d=Math.ceil(y0/dec)*dec;d<=y1;d+=dec){s+='<path d="M'+r2(X(d))+' 0V'+H+'" stroke="'+th.grid+'"/>';if(X(d)>16)head+=text(X(d),18,String(d),{s:12,f:th.dim});}
+  if(UND){var ux=end+14;s+='<rect x="'+r2(ux)+'" y="6" width="'+UND+'" height="'+(H-10)+'" rx="8" fill="'+th.cap+'"/>';head+=text(ux+UND/2,18,'No date',{s:11,f:th.dim});}
+  ord.ids.forEach(function(p){var q=doc.people[p],l=life[p],yy=y[p],st='stroke="'+th.life+'" stroke-width="2"',g='<g class="life" data-p="'+p+'">';
+    names+='<g class="pp" data-p="'+p+'" tabindex="0" role="button" aria-label="'+esc(opt.nameOf(p))+'"><rect x="0" y="'+(yy-rh/2)+'" width="100%" height="'+rh+'" fill="transparent"/>'+text(opt.nameW-8,yy+5,opt.short(p),{a:'end',w:600,s:13,f:th.ink})+'</g>';
+    if(l.start===null)g+='<path d="M'+X(y0)+' '+yy+'H'+r2(end)+'" '+st+' stroke-dasharray="1 6" stroke-linecap="round"/>';
+    else{var a=X(l.start),b=l.end===null?a:Math.max(a,X(Math.min(l.end,y1)));
+      if(!l.birthKnown)g+='<path d="M'+r2(Math.max(0,a-46))+' '+yy+'H'+r2(a)+'" '+st+' stroke-dasharray="1 6" stroke-linecap="round"/>';
+      else if(C.uncertain(q.birth))g+='<path d="M'+r2(X(C.year(q.birth.lo)))+' '+yy+'H'+r2(X(C.year(q.birth.hi)+1))+'" stroke="'+th.life+'" stroke-width="7" opacity=".35"/>';
+      g+='<path d="M'+r2(a)+' '+yy+'H'+r2(b)+'" '+st+'/>';if(l.birthKnown)g+='<path d="M'+r2(a)+' '+(yy-5)+'v10" '+st+'/>';
+      if(l.endKind==='died')g+='<path d="M'+r2(b)+' '+(yy-5)+'v10" '+st+'/>';
+      if(l.endKind==='fade')[0.55,0.3,0.12].forEach(function(o,i){g+='<path d="M'+r2(b+i*9)+' '+yy+'h9" '+st+' opacity="'+o+'"/>';});}
+    s+=g+'</g>';});
+  all.forEach(function(t){if(t.date)t.x=X(C.datePos(t.date));else t.x=end+14+UND/2+((t.lane||0)-(lanes-1)/2)*16;});
+  var placed=[];all.filter(function(t){return t.date&&t.from.length;}).sort(function(a,b){return a.x-b.x;}).forEach(function(t){var k=0,x0=t.x;
+    while(k<4&&placed.some(function(o){return Math.abs(o.x-t.x)<9&&o.a<=t.b+6&&t.a<=o.b+6;})){k++;t.x=x0+(k%2?1:-1)*Math.ceil(k/2)*3;}placed.push(t);});
+  all.slice().sort(function(a,b){return opt.nameOf(a.to).localeCompare(opt.nameOf(b.to));}).forEach(function(t){var c=color(th,t.group),tx=r2(t.x),g='<g class="th" data-ev="'+t.ev+'" tabindex="0" role="button" aria-label="'+esc(opt.threadLabel(t))+'">';
+    if(t.date&&C.uncertain(t.date)){var w=(C.year(t.date.hi)+1-C.year(t.date.lo))*ppy;if(w>13)g+='<rect x="'+r2(X(C.year(t.date.lo)))+'" y="'+(y[t.to]-6)+'" width="'+r2(w)+'" height="12" rx="6" fill="'+c+'" opacity=".35"/>';}
+    if(t.from.length)g+='<path d="M'+tx+' '+t.a+'V'+t.b+'" stroke="'+th.bg+'" stroke-width="6"/><path class="ln" d="M'+tx+' '+t.a+'V'+t.b+'" fill="none" stroke="'+c+'" stroke-width="3"'+dash(t.group)+'/><path class="hit" d="M'+tx+' '+t.a+'V'+t.b+'" stroke="transparent" stroke-width="14"/>';
+    t.from.forEach(function(p){g+='<circle cx="'+tx+'" cy="'+y[p]+'" r="4.5" fill="'+th.bg+'" stroke="'+c+'" stroke-width="2.5"/>';});
+    if(C.uncertain(t.date))g+='<circle cx="'+tx+'" cy="'+y[t.to]+'" r="11" fill="none" stroke="'+c+'" stroke-width="2" stroke-dasharray="2 3"/>';
+    s+=g+'<circle cx="'+tx+'" cy="'+y[t.to]+'" r="6.5" fill="'+c+'" stroke="'+th.bg+'" stroke-width="2"/></g>';});
+  return{body:s,head:head,names:names,w:W,h:H,ppy:ppy,rows:ord.ids.length};}
+
+root.FLViews={THEMES:THEMES,FONT:FONT,esc:esc,short:short,measure:measure,color:color,dash:dash,weaveModel:weaveModel,weaveLayout:weaveLayout,weaveGeo:weaveGeo,weaveDraw:weaveDraw,timeline:timeline};
+})(window);
+</script>
+<script id="fl-app">
+/* Faith Lineage interface. */
+(function(){
+'use strict';
+var C=window.FLCore,T=window.FLTrad,V=window.FLViews;
+var KEY='appaday.231.doc',UIKEY='appaday.231.ui';
+var NOW=new Date().getFullYear();
+var $=function(s,el){return(el||document).querySelector(s);};
+var $$=function(s,el){return Array.prototype.slice.call((el||document).querySelectorAll(s));};
+var reduced=function(){return window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;};
+var wide=function(){return window.innerWidth>=900;};
+function h(tag,a){var el=document.createElement(tag),i;a=a||{};Object.keys(a).forEach(function(k){var v=a[k];if(v===null||v===undefined||v===false)return;
+  if(k==='text')el.textContent=v;else if(k==='class')el.className=v;else if(k.slice(0,2)==='on')el.addEventListener(k.slice(2),v);else if(k==='value')el.value=v;else if(k==='checked')el.checked=!!v;else el.setAttribute(k,v===true?'':v);});
+  for(i=2;i<arguments.length;i++)add(el,arguments[i]);return el;}
+function add(el,c){if(c===null||c===undefined||c===false)return;if(Array.isArray(c))c.forEach(function(x){add(el,x);});else el.appendChild(typeof c==='string'?document.createTextNode(c):c);}
+function clear(el){el.textContent='';return el;}
+function btn(label,fn,cls,a){var o=a||{};o.type='button';o.onclick=fn;o['class']=cls||null;o.text=label;return h('button',o);}
+function opts(list,cur){return list.map(function(o){var e=h('option',{value:o[0],text:o[1]});if(o[0]===cur)e.selected=true;return e;});}
+function select(label,list,cur,on){var s=h('select',{'aria-label':label,onchange:function(){if(on)on(s.value);}},opts(list,cur));return s;}
+
+/* ---------- storage ---------- */
+var store={v:1,cur:null,charts:{}},ui={theme:null,officiants:false,parents:true,trad:'catholic',sample:false},saveOk=true,saveT=null,undo=[];
+var doc=null;
+var st={view:'person',sel:null,selEv:null,focus:false,year:null,playing:null,chain:'all',expanded:{},opened:{},openAll:false,pathTo:'',order:null,orderDoc:null,wx:null,pan:null,seed:7,
+  tl:{zoom:1,all:false},list:{group:'',house:'',missing:''},legend:''};
+function load(){
+  try{var u=JSON.parse(localStorage.getItem(UIKEY)||'null');if(u)Object.keys(ui).forEach(function(k){if(u[k]!==undefined)ui[k]=u[k];});}catch(e){}
+  try{var s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.charts){Object.keys(s.charts).forEach(function(k){try{var d=C.sanitize(s.charts[k]);d.id=k;store.charts[k]=d;}catch(e){}});store.cur=s.cur;}}catch(e){saveOk=false;}
+  if(!store.charts[store.cur])store.cur=Object.keys(store.charts)[0]||null;
+  if(ui.sample)doc=window.FLDemo.sample();else doc=store.cur?store.charts[store.cur]:C.emptyDoc();
+}
+function saveNow(){clearTimeout(saveT);saveT=null;var was=saveOk;
+  try{if(!doc.sample&&(Object.keys(doc.people).length||store.charts[doc.id])){store.charts[doc.id]=doc;store.cur=doc.id;}localStorage.setItem(KEY,JSON.stringify(store));saveOk=true;}catch(e){saveOk=false;}
+  try{localStorage.setItem(UIKEY,JSON.stringify(ui));}catch(e){saveOk=false;}
+  if(was!==saveOk)banner();}
+function scheduleSave(){clearTimeout(saveT);saveT=setTimeout(saveNow,300);}
+window.addEventListener('pagehide',saveNow);
+function snapshot(){undo.push({id:doc.id,json:JSON.stringify(doc)});if(undo.length>20)undo.shift();}
+function commit(fn,msg){snapshot();fn(doc);C.prune(doc);doc.updatedAt=Date.now();fixSel();scheduleSave();render();if(msg)toast(msg,true);}
+function doUndo(){var u=undo.pop();if(!u)return;var d=JSON.parse(u.json);doc=d;if(!d.sample){store.charts[d.id]=d;store.cur=d.id;}ui.sample=!!d.sample;fixSel();scheduleSave();closeModal();render();toast('Undone.');}
+function fixSel(){if(st.sel&&!doc.people[st.sel]){st.sel=null;st.focus=false;}if(st.selEv&&!doc.events[st.selEv])st.selEv=null;}
+function touch(rec){rec.updatedAt=Date.now();return rec;}
+function bury(d,id){d.tombs[id]=Date.now();}
+
+/* ---------- names and labels ---------- */
+var nameOf=function(id){return doc.people[id]?doc.people[id].name:'';};
+function people(){return Object.keys(doc.people).sort(function(a,b){return nameOf(a).localeCompare(nameOf(b));});}
+function whoLabel(id){var p=doc.people[id],bits=[];if(p.birth)bits.push('born '+C.dateText(p.birth));else if(p.house&&doc.houses[p.house])bits.push(doc.houses[p.house].label);return p.name+(bits.length&&people().filter(function(q){return nameOf(q)===p.name;}).length>1?' ('+bits[0]+')':'');}
+function mostConnected(){var c=C.circle(doc),got={};C.threads(doc,{}).forEach(function(t){t.from.concat([t.to]).forEach(function(p){got[p]=(got[p]||0)+1;});});return people().sort(function(a,b){return(got[b]||0)-(got[a]||0)||(c[b]||0)-(c[a]||0);})[0]||null;}
+function center(){return st.sel||(doc.me&&doc.people[doc.me]?doc.me:mostConnected());}
+function joinNames(a){return a.length<2?(a[0]||''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];}
+function evSummary(e){var who=e.roles.map(function(r){return r.who?nameOf(r.who)+' ('+C.roleLabel(e,r)+')':r.group;}).filter(Boolean);return C.msLabel(e)+', '+C.dateText(e.date)+(who.length?': '+joinNames(who):': no one recorded');}
+function threadLabel(t){var ev=doc.events[t.ev||t.evs[0]];if(t.evs&&t.evs.length>1)return t.evs.length+' milestones between households';return nameOf(ev.person)+', '+evSummary(ev);}
+function themeName(){return ui.theme||(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');}
+function theme(){return V.THEMES[themeName()];}
+function swatch(g){var s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('class','swatch');s.setAttribute('width','34');s.setAttribute('height','12');s.setAttribute('aria-hidden','true');
+  s.innerHTML='<path d="M2 6H32" stroke="'+V.color(theme(),g)+'" stroke-width="3.2"'+V.dash(g)+'/>';return s;}
+
+/* ---------- toast, banner, modal ---------- */
+var toastT=null;
+function toast(msg,canUndo){var t=clear($('#toast')),box=h('div',{},h('span',{text:msg}),canUndo&&undo.length?btn('Undo',function(){clear($('#toast'));doUndo();}):null);t.appendChild(box);clearTimeout(toastT);toastT=setTimeout(function(){clear(t);},6000);}
+function say(msg){$('#live').textContent=msg;}
+function banner(){var b=clear($('#banner'));
+  if(doc.sample)add(b,[h('span',{text:'Sample. Every person here is invented.'}),btn('Clear sample',leaveSample)]);
+  else if(!saveOk)add(b,[h('span',{text:'Not saved on this device. Export a file.'}),btn('Export',openExport)]);
+  b.hidden=!b.firstChild;}
+var lastFocus=null;
+function modal(title,build){var s=clear($('#sheet'));clear($('#toast'));if($('#modal').hidden)lastFocus=document.activeElement;
+  add(s,h('div',{'class':'sheethead'},h('h2',{id:'sheetTitle',text:title}),btn('Close',closeModal,'quiet')));build(s);$('#modal').hidden=false;s.scrollTop=0;
+  var f=$('input:not([type=file]),select',s)||$('button',s);if(f&&(wide()||f.tagName!=='INPUT'))f.focus();else s.querySelector('button').focus();}
+function closeModal(){if($('#modal').hidden)return;$('#modal').hidden=true;clear($('#sheet'));if(lastFocus&&document.contains(lastFocus))lastFocus.focus();}
+
+/* ---------- form parts ---------- */
+function dateField(label,value){
+  var kind=value?value.kind:'none',a=value?(value.kind==='about'?String(C.year(value.lo)+2):value.kind==='exact'?value.lo:String(C.year(value.lo))):'',b=value&&value.kind==='range'?String(C.year(value.hi)):'';
+  var box=h('div',{'class':'datef'}),fields=h('div',{'class':'row'}),i1,i2;
+  var sel=select(label+': how well is it known',[['none','Not known'],['year','Year only'],['exact','Exact day'],['about','About a year'],['range','Between two years']],kind,function(v){kind=v;a='';b='';draw();});
+  function num(v,ph){return h('input',{type:'number',inputmode:'numeric',min:1000,max:2200,placeholder:ph,value:v,'aria-label':label+' '+ph,'class':'grow'});}
+  function draw(){clear(fields);i1=i2=null;
+    if(kind==='exact'){i1=h('input',{type:'date',value:a,'aria-label':label+' day','class':'grow'});add(fields,i1);}
+    else if(kind==='year'||kind==='about'){i1=num(a,'year');add(fields,[i1,kind==='about'?h('span',{'class':'small dim',text:'within two years or so'}):null]);}
+    else if(kind==='range'){i1=num(a,'from year');i2=num(b,'to year');add(fields,[i1,i2]);}}
+  add(box,[h('label',{text:label}),sel,fields]);draw();
+  return{el:box,get:function(){return kind==='none'?null:C.makeDate(kind,i1?i1.value:'',i2?i2.value:'');}};}
+/* type a name; matches appear; unknown names become new people */
+function namePicker(label,o){
+  o=o||{};var chosen=o.value||null,forceNew=false;
+  var input=h('input',{type:'text',maxlength:60,placeholder:o.placeholder||'Name','aria-label':label,autocomplete:'off',value:chosen?nameOf(chosen):''}),hint=h('div',{'class':'small dim'}),chips=h('div',{'class':'chips'});
+  function matches(q){var n=C.norm(q);return people().filter(function(p){return C.norm(nameOf(p)).indexOf(n)>=0&&(!o.exclude||o.exclude().indexOf(p)<0);});}
+  function sync(){clear(chips);var q=input.value.trim();hint.textContent='';
+    if(!q){(o.offer?o.offer():[]).forEach(function(p){add(chips,btn(o.offerLabel?o.offerLabel(p):whoLabel(p),function(){set(p);}));});return;}
+    var m=matches(q),exact=people().filter(function(p){return C.norm(nameOf(p))===C.norm(q);});
+    if(!forceNew&&(!chosen||C.norm(nameOf(chosen))!==C.norm(q)))chosen=exact[0]||null;
+    if(chosen&&!forceNew){hint.textContent='Already in your chart: '+whoLabel(chosen)+(doc.people[chosen].birth?', born '+C.dateText(doc.people[chosen].birth):'');
+      m.filter(function(p){return p!==chosen;}).slice(0,5).forEach(function(p){add(chips,btn(whoLabel(p),function(){set(p);}));});
+      add(chips,btn('Someone new called '+q,function(){forceNew=true;chosen=null;sync();changed();}));}
+    else{hint.textContent='Will be added as a new person.';m.slice(0,5).forEach(function(p){add(chips,btn(whoLabel(p),function(){set(p);}));});}}
+  function changed(){if(o.onchange)o.onchange();}
+  function set(p){chosen=p;forceNew=false;input.value=nameOf(p);sync();changed();}
+  input.addEventListener('input',function(){forceNew=false;sync();changed();});input.addEventListener('focus',sync);
+  sync();
+  return{el:h('div',{},h('label',{text:label}),input,chips,hint),input:input,refresh:sync,set:set,
+    get:function(){var q=input.value.trim();if(!q)return null;return chosen&&!forceNew?{id:chosen}:{name:q};}};}
+/* turn a picker value into an id, adding the person once per name */
+function resolve(d,v,made){if(!v)return null;if(v.id)return v.id;var k=C.norm(v.name)||v.name;if(made[k])return made[k];var p=C.newPerson(v.name.slice(0,60));d.people[p.id]=p;return made[k]=p.id;}
+
+/* ---------- add or edit a milestone ---------- */
+function openEvent(o){
+  o=o||{};var ev=o.ev?doc.events[o.ev]:null;
+  var trad=ev?ev.tradition:ui.trad,type=ev?ev.type:T.pack(trad).ms[0].id,dismissed={},rows=[],whoP,dateP,placeI,noteI,labelI,rolesBox,notesBox,errBox,msSel;
+  modal(ev?'Edit milestone':'Add a milestone',function(s){
+    whoP=namePicker('Who was it for?',{value:ev?ev.person:o.person,onchange:function(){rows.forEach(function(r){if(r.pick)r.pick.refresh();});drawNotes();}});
+    var order=T.PACKS.slice().sort(function(a,b){return(b.id===ui.trad)-(a.id===ui.trad);});
+    var tradSel=select('Tradition',order.map(function(p){return[p.id,p.label];}),trad,function(v){trad=v;type=T.pack(v).ms[0].id;fillMs();drawRoles(true);});
+    msSel=select('Milestone',[],type,function(v){type=v;drawRoles(true);});
+    var packLine=h('p',{'class':'small dim'});
+    function fillMs(){clear(msSel);add(msSel,opts(T.pack(trad).ms.map(function(m){return[m.id,m.label];}),type));packLine.textContent=T.pack(trad).line;}
+    fillMs();
+    dateP=dateField('Date'+(type==='mitzvah'?' of the celebration':''),ev?ev.date:null);
+    labelI=h('input',{type:'text',maxlength:60,'aria-label':'Your own name for this milestone',placeholder:'Optional',value:ev?ev.label:''});
+    placeI=h('input',{type:'text',maxlength:100,'aria-label':'Place',value:ev?ev.place:''});
+    noteI=h('textarea',{rows:2,maxlength:1000,'aria-label':'Note'},ev?ev.note:'');
+    rolesBox=h('div');notesBox=h('div');errBox=h('div',{'class':'err',role:'alert'});
+    add(s,[h('div',{'class':'step'},h('h3',{text:'1. Who?'}),whoP.el),
+      h('div',{'class':'step'},h('h3',{text:'2. What?'}),h('label',{text:'Tradition'}),tradSel,packLine,h('label',{text:'Milestone'}),msSel,dateP.el),
+      h('div',{'class':'step'},h('h3',{text:'3. Who stood with them?'}),rolesBox),notesBox,
+      h('details',{},h('summary',{'class':'btn',text:'Place, note, own title'}),h('label',{text:'Place'}),placeI,h('label',{text:'Note'+(type==='ijazah'?' (such as the reading, Hafs from Asim)':'')}),noteI,h('label',{text:'Your own name for this milestone'}),labelI),
+      errBox,h('div',{'class':'actions'},ev?btn('Delete',function(b){var t=b.target;if(t.getAttribute('data-sure')){commit(function(d){delete d.events[ev.id];bury(d,ev.id);},'Milestone deleted.');closeModal();}else{t.setAttribute('data-sure','1');t.textContent='Tap again to delete';}},'danger'):null,
+        ev?null:btn('Save and add another',function(){save(true);}),btn('Save',function(){save(false);},'primary'))]);
+    if(ev)ev.roles.forEach(function(r){addRow(T.roleDef(ev.tradition,ev.type,r.role),r);});
+    drawRoles(false);
+  });
+  function others(){var v=whoP.get();return v&&v.id?[v.id]:[];}
+  function addRow(def,r){
+    var row={def:def,el:h('div',{'class':'rolerow'})};
+    row.label=h('input',{type:'text',maxlength:60,'aria-label':'Name of this role',value:(r&&r.label)||'',placeholder:def.label});
+    if(def.flags.indexOf('g')>=0){row.box=h('input',{type:'checkbox',checked:r?!!r.group:false,onchange:drawNotes});add(row.el,h('label',{'class':'check'},row.box,def.label));row.get=function(){return row.box.checked?{who:null,group:def.label}:null;};}
+    else{row.pick=namePicker(def.label+(def.flags.indexOf('*')>=0?' (officiant)':''),{value:r?r.who:null,exclude:others,placeholder:'Name, or leave blank if not recorded',onchange:function(){drawNotes();partnerOffer(row);},
+          offer:function(){var v=whoP.get();return def.key==='sponsor'&&trad==='catholic'&&type==='confirmation'&&v&&v.id?C.suggestSponsors(doc,v.id):[];},offerLabel:function(p){return nameOf(p)+': often a baptism godparent (canon 893)';}});
+      row.offerBox=h('div',{'class':'chips'});
+      add(row.el,[row.pick.el,row.offerBox,h('details',{},h('summary',{'class':'small dim',text:'Rename this role'}),row.label)]);
+      row.get=function(){var v=row.pick.get();if(v)return{who:v,group:''};return r&&r.group&&!r.who?{who:null,group:r.group}:null;};}
+    rows.push(row);return row;}
+  function partnerOffer(row){clear(row.offerBox);var v=row.pick.get();if(!v||!v.id)return;
+    var taken=rows.map(function(x){var g=x.pick&&x.pick.get();return g&&g.id;});
+    doc.people[v.id].partners.forEach(function(q){if(taken.indexOf(q)>=0||others().indexOf(q)>=0)return;add(row.offerBox,btn('with '+nameOf(q)+' too?',function(){
+      var key=row.def.key==='godmother'?'godfather':row.def.key==='godfather'?'godmother':row.def.key;
+      var free=rows.filter(function(x){return x.pick&&x.def.key===key&&!x.pick.get();})[0]||addRow(T.roleDef(trad,type,key));placeRows();free.pick.set(q);clear(row.offerBox);}));});}
+  var extra=null;
+  function placeRows(){clear(rolesBox);rows.forEach(function(r){add(rolesBox,r.el);});add(rolesBox,extra);}
+  function drawRoles(reset){
+    var ms=T.milestone(trad,type);
+    if(reset){var kept=rows.map(function(r){var g=r.pick&&r.pick.get();return g;}).filter(Boolean);rows=[];
+      ms.roles.forEach(function(d){if(d[2]&&d[2].indexOf('+')>=0)return;addRow(T.roleDef(trad,type,d[0]));});
+      kept.forEach(function(g){var f=rows.filter(function(r){return r.pick&&!r.pick.get();})[0]||addRow(T.roleDef(trad,type,ms.roles[0][0]));if(g.id)f.pick.set(g.id);else{f.pick.input.value=g.name;f.pick.refresh();}});}
+    else if(!ev&&!rows.length){ms.roles.forEach(function(d){if(d[2]&&d[2].indexOf('+')>=0)return;addRow(T.roleDef(trad,type,d[0]));});}
+    var choices=ms.roles.filter(function(d){return!(d[2]&&d[2].indexOf('g')>=0);}).map(function(d){return[d[0],'another '+d[1]];}).concat([['other','Other (your own words)']]);
+    var sel=select('Add another role',[['','Add another role']].concat(choices),'',function(k){if(!k)return;var def=k==='other'?{key:'free',label:'stood with',flags:''}:T.roleDef(trad,type,k);var r=addRow(def);placeRows();if(k==='other'){$('details',r.el).open=true;r.label.focus();}else r.pick.input.focus();sel.value='';});
+    extra=h('div',{},h('label',{text:'More'}),sel);placeRows();drawNotes();}
+  function build(d,made){
+    var person=resolve(d,whoP.get(),made);
+    var roles=[];rows.forEach(function(r){var g=r.get();if(!g)return;var who=resolve(d,g.who,made),lab=r.label.value.trim();
+      if(!who&&!g.group)return;if(roles.some(function(x){return x.who===who&&x.role===r.def.key&&x.group===g.group;}))return;
+      roles.push({who:who,group:g.group,role:r.def.key,label:lab===r.def.label?'':lab});});
+    return{id:ev?ev.id:C.newId(),person:person,tradition:trad,type:type,label:labelI.value.trim(),date:dateP.get(),place:placeI.value.trim(),note:noteI.value.trim(),roles:roles,updatedAt:Date.now()};}
+  function preview(){var d=JSON.parse(JSON.stringify(doc)),e=build(d,{});if(!e.person)return[];d.events[e.id]=e;return C.notes(d,e);}
+  function drawNotes(){if(!notesBox)return;clear(notesBox);preview().forEach(function(n){if(dismissed[n.id])return;
+      add(notesBox,h('div',{'class':'note','data-note':n.id},h('span',{text:n.text}),n.block?null:btn('Dismiss',function(){dismissed[n.id]=1;drawNotes();},'quiet')));});}
+  function save(more){
+    errBox.textContent='';
+    if(!whoP.get()){errBox.textContent='Type who the milestone was for.';whoP.input.focus();return;}
+    if(preview().some(function(n){return n.block;})){errBox.textContent='Someone cannot stand with themselves. Check the name.';return;}
+    var made={},e;
+    commit(function(d){e=build(d,made);d.events[e.id]=e;ui.trad=trad;if(!d.me&&Object.keys(d.events).length===1)d.me=e.person;},ev?'Saved.':'Added.');
+    st.sel=e.person;st.selEv=null;
+    if(more){openEvent({});}else{closeModal();render();}}
+  if(o.ev)drawNotes();
+}
+/* fast path: one person stood with several */
+function openStoodWith(sponsor){
+  var trad=ui.trad,ms,role,list=[];
+  modal(nameOf(sponsor)+' stood with...',function(s){
+    var msSel=h('select',{'aria-label':'Milestone',onchange:function(){ms=msSel.value;fillRole();}}),roleSel=h('select',{'aria-label':'Role',onchange:function(){role=roleSel.value;}});
+    var tradSel=select('Tradition',T.PACKS.map(function(p){return[p.id,p.label];}),trad,function(v){trad=v;fillMs();});
+    function fillMs(){var l=T.pack(trad).ms.filter(function(m){return m.roles.some(function(r){return!(r[2]&&r[2].indexOf('g')>=0);});});ms=l[0].id;clear(msSel);add(msSel,opts(l.map(function(m){return[m.id,m.label];}),ms));fillRole();}
+    function fillRole(){var l=T.milestone(trad,ms).roles.filter(function(r){return!(r[2]&&r[2].indexOf('g')>=0);});role=l[0][0];clear(roleSel);add(roleSel,opts(l.map(function(r){return[r[0],r[1]];}),role));}
+    fillMs();
+    var pick=namePicker('Name',{exclude:function(){return[sponsor];}}),dp=dateField('Date (for this one)',null),listBox=h('div'),err=h('div',{'class':'err',role:'alert'}),dpBox=h('div',{},dp.el);
+    function push(){var v=pick.get();if(!v)return false;list.push({v:v,date:dp.get()});pick.input.value='';pick.refresh();dp=dateField('Date (for this one)',null);clear(dpBox);add(dpBox,dp.el);draw();return true;}
+    function draw(){clear(listBox);list.forEach(function(x,i){add(listBox,h('div',{'class':'ms'},h('div',{text:(x.v.id?nameOf(x.v.id):x.v.name)+', '+C.dateText(x.date)}),btn('Take off',function(){list.splice(i,1);draw();},'quiet')));});}
+    pick.input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();push();pick.input.focus();}});
+    add(s,[h('label',{text:'Tradition'}),tradSel,h('label',{text:'Milestone'}),msSel,h('label',{text:'Their role'}),roleSel,h('div',{'class':'step'},pick.el,dpBox,btn('Add to the list',function(){push();pick.input.focus();})),listBox,err,
+      h('div',{'class':'actions'},btn('Save all',function(){push();if(!list.length){err.textContent='Add at least one name.';return;}
+        commit(function(d){var made={},once=T.milestone(trad,ms).once;list.forEach(function(x){var p=resolve(d,x.v,made);if(p===sponsor)return;
+          var e=once&&Object.keys(d.events).map(function(k){return d.events[k];}).filter(function(e){return e.person===p&&e.type===ms&&e.tradition===trad;})[0];
+          if(!e){e={id:C.newId(),person:p,tradition:trad,type:ms,label:'',date:x.date,place:'',note:'',roles:[]};d.events[e.id]=e;}
+          if(!e.date)e.date=x.date;if(!e.roles.some(function(r){return r.who===sponsor&&r.role===role;}))e.roles.push({who:sponsor,group:'',role:role,label:''});touch(e);});ui.trad=trad;},'Saved.');
+        closeModal();},'primary'))]);
+  });}
+
+/* ---------- person editor ---------- */
+function openPerson(id){
+  var p=id?doc.people[id]:null;
+  var draft=p?JSON.parse(JSON.stringify(p)):C.newPerson('');
+  modal(p?'Edit person':'Add a person',function(s){
+    var name=h('input',{type:'text',maxlength:60,'aria-label':'Name',value:draft.name});
+    var birth=dateField('Born',draft.birth),death=dateField('Died',draft.death);
+    var status=select('Living status',[['unknown','Not known'],['living','Living'],['died','Has died']],draft.status);
+    var note=h('textarea',{rows:2,maxlength:1000,'aria-label':'Note'},draft.note);
+    var newHouse=h('input',{type:'text',maxlength:60,'aria-label':'New household name',placeholder:'New household name'}),houseSel=h('select',{'aria-label':'Household',onchange:function(){draft.house=houseSel.value;newHouse.hidden=houseSel.value!=='+';drawRel();}});
+    function fillHouse(){clear(houseSel);add(houseSel,opts([['','None']].concat(Object.keys(doc.houses).map(function(k){return[k,doc.houses[k].label];}),[['+','New household...']]),draft.house||''));newHouse.hidden=houseSel.value!=='+';}
+    fillHouse();
+    var relBox=h('div'),err=h('div',{'class':'err',role:'alert'});
+    var shareWith=null,nudge=draft.row||0,nudgeText=h('span',{'class':'small dim'});
+    function nudgeShow(){nudgeText.textContent=nudge?(Math.abs(nudge)+' '+(nudge>0?'down':'up')):'where the family links put them';}
+    nudgeShow();
+    function rel(kind,title){var box=h('div',{},h('label',{text:title})),chips=h('div',{'class':'chips'});
+      draft[kind].forEach(function(q){add(chips,btn(nameOf(q)+' \u00d7',function(){draft[kind]=draft[kind].filter(function(x){return x!==q;});drawRel();},null,{'aria-label':'Take off '+nameOf(q)}));});
+      var sel=select('Add to '+title,[['','Add...']].concat(people().filter(function(q){return q!==id&&draft[kind].indexOf(q)<0;}).map(function(q){return[q,whoLabel(q)];})),'',function(v){if(!v)return;draft[kind].push(v);drawRel();});
+      var nw=h('input',{type:'text',maxlength:60,placeholder:'or a new name','aria-label':'New person for '+title});
+      var addNew=btn('Add',function(){var v=nw.value.trim();if(!v)return;var n=C.newPerson(v);commit(function(d){d.people[n.id]=n;});draft[kind].push(n.id);drawRel();});
+      add(box,[chips,sel,h('div',{'class':'row'},h('div',{'class':'grow'},nw),addNew)]);return box;}
+    function drawRel(){clear(relBox);add(relBox,[rel('parents','Parents'),rel('partners','Partners')]);
+      if(!draft.house){var from=draft.parents.map(function(q){return doc.people[q].house;}).filter(Boolean)[0];
+        if(from)add(relBox,btn('Use the parents\' household ('+doc.houses[from].label+')',function(){draft.house=from;fillHouse();drawRel();}));
+        else if(draft.partners.length){var q=draft.partners[0],ph=doc.people[q].house;add(relBox,btn(ph?'Join '+nameOf(q)+'\'s household':'Share a household with '+nameOf(q),function(){
+              if(ph){draft.house=ph;fillHouse();}else{draft.house='+';fillHouse();newHouse.value=(name.value.trim().split(' ')[0]||'New')+' and '+nameOf(q).split(' ')[0];shareWith=q;}drawRel();}));}}}
+    drawRel();
+    add(s,[h('label',{text:'Name'}),name,birth.el,death.el,h('label',{text:'Living status'}),status,h('label',{text:'Household'}),houseSel,newHouse,relBox,
+      h('label',{text:'Generation on the Weave'}),h('div',{'class':'row'},btn('Move up',function(){nudge--;nudgeShow();}),btn('Move down',function(){nudge++;nudgeShow();}),nudgeText),
+      h('label',{text:'Note'}),note,
+      p?h('div',{},h('label',{text:'This is...'}),btn(doc.me===id?'You (tap to unset)':'Me',function(){commit(function(d){d.me=d.me===id?null:id;});openPerson(id);}),
+        h('label',{text:'Merge with another entry for the same person'}),select('Merge with',[['','Choose...']].concat(people().filter(function(q){return q!==id;}).map(function(q){return[q,whoLabel(q)];})),'',function(v){if(v)askMerge(id,v);})):null,
+      err,h('div',{'class':'actions'},p?btn('Delete',function(){askDelete(id);},'danger'):null,btn('Save',function(){
+        var n=name.value.trim();if(!n){err.textContent='A name is needed.';return;}
+        var test=JSON.parse(JSON.stringify(doc));
+        var rec=JSON.parse(JSON.stringify(draft));rec.name=n;rec.birth=birth.get();rec.death=death.get();rec.status=rec.death?'died':status.value;rec.note=note.value.trim();rec.row=nudge||null;
+        var hs=null;if(houseSel.value==='+'){var lab=newHouse.value.trim();if(lab){hs={id:C.newId(),label:lab,updatedAt:Date.now()};rec.house=hs.id;}else rec.house=null;}else rec.house=houseSel.value||null;
+        function apply(d){if(hs)d.houses[hs.id]=hs;var old=d.people[rec.id];
+          if(old)old.partners.forEach(function(q){if(rec.partners.indexOf(q)<0&&d.people[q])touch(d.people[q]).partners=d.people[q].partners.filter(function(x){return x!==rec.id;});});
+          rec.partners.forEach(function(q){if(d.people[q]&&d.people[q].partners.indexOf(rec.id)<0){d.people[q].partners.push(rec.id);touch(d.people[q]);}});
+          if(hs&&shareWith&&d.people[shareWith])touch(d.people[shareWith]).house=hs.id;
+          d.people[rec.id]=touch(rec);if(!d.me&&Object.keys(d.people).length===1)d.me=rec.id;}
+        apply(test);var loop=C.wouldLoop(test);
+        if(loop){err.textContent='That would make someone their own ancestor: '+test.people[loop.parent].name+' as a parent of '+test.people[loop.child].name+'.';return;}
+        commit(apply,'Saved.');st.sel=rec.id;closeModal();render();},'primary'))]);
+  });}
+function askDelete(id){var n=C.threads(doc,{officiants:true}).filter(function(t){return t.to===id||t.from.indexOf(id)>=0;}).length;
+  modal('Delete '+nameOf(id)+'?',function(s){add(s,[h('p',{text:(n===1?'1 thread goes':n+' threads go')+' with them. You can undo this.'}),h('div',{'class':'actions'},btn('Keep',function(){openPerson(id);}),btn('Delete',function(){
+    var nm=nameOf(id);commit(function(d){Object.keys(d.events).forEach(function(k){var e=d.events[k];if(e.person===id){delete d.events[k];bury(d,k);return;}
+          if(e.roles.some(function(r){return r.who===id;})){e.roles=e.roles.filter(function(r){return r.who!==id;});touch(e);}});
+        Object.keys(d.people).forEach(function(k){var q=d.people[k];if(q.parents.indexOf(id)>=0||q.partners.indexOf(id)>=0){q.parents=q.parents.filter(function(x){return x!==id;});q.partners=q.partners.filter(function(x){return x!==id;});touch(q);}});
+        delete d.people[id];bury(d,id);},nm+' deleted.');closeModal();},'danger'))]);});}
+function askMerge(keep,other){
+  modal('Merge these two?',function(s){add(s,[h('p',{text:'Everything recorded for '+whoLabel(other)+' moves to '+whoLabel(keep)+', and the second entry goes away. You can undo this.'}),
+    h('div',{'class':'actions'},btn('Cancel',function(){openPerson(keep);}),btn('Merge',function(){
+      var copy=JSON.parse(JSON.stringify(doc)),map={};map[other]=keep;var r=C.mergeDocs(copy,copy,map).doc;
+      var gone=r.people[other];if(gone)delete r.people[other];C.prune(r);
+      if(C.wouldLoop(r)){toast('Those two are parent and child somewhere in the chain, so they cannot be one person.');return;}
+      snapshot();r.tombs[other]=Date.now();r.people[keep].updatedAt=Date.now();r.updatedAt=Date.now();r.sample=doc.sample;r.id=doc.id;if(r.me===other)r.me=keep;doc=r;fixSel();st.sel=keep;scheduleSave();closeModal();render();toast('Merged.',true);},'primary'))]);});}
+
+/* ---------- routing and rendering ---------- */
+function route(){var m=location.hash.match(/^#(person|weave|timeline|list)(?:\/([A-Za-z0-9_-]+))?/);
+  if(!m){st.view=wide()?'weave':'person';}else{st.view=m[1];if(m[2]&&doc.people[m[2]])st.sel=m[2];}
+  stopPlay();render();}
+function go(view,id){var hash='#'+view+(view==='person'&&id?'/'+id:'');if(id){st.sel=id;}if(location.hash===hash){st.view=view;render();}else location.hash=hash;}
+function choose(id){st.sel=id;st.selEv=null;st.focus=true;st.pathTo='';st.expanded={};if(st.view==='person')go('person',id);else render();}
+function render(){
+  stopPlay();
+  var empty=!Object.keys(doc.people).length,v=$('#view');
+  document.documentElement.setAttribute('data-theme',themeName());
+  $('#toolbar').hidden=empty;$('#addBtn').hidden=empty;banner();
+  $$('nav a').forEach(function(a){if(a.getAttribute('href')==='#'+st.view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+  clear(v);$('#panel').hidden=true;
+  if(empty){welcome(v);return;}
+  panel();
+  if(st.view==='weave')weaveView(v);else if(st.view==='timeline')timelineView(v);else if(st.view==='list')listView(v);else{var page=h('div',{'class':'page'});add(v,page);personInto(page,center(),false);}
+}
+function panel(){var p=$('#panel');clear(p);p.hidden=true;
+  if(st.view!=='weave'&&st.view!=='timeline')return;
+  var ev=st.selEv&&doc.events[st.selEv];
+  if(wide()){p.hidden=false;if(ev){eventCard(p,ev);}else if(center())personInto(p,center(),true);return;}
+  if(ev){p.hidden=false;eventCard(p,ev);add(p,btn('Close',clearFocus,'quiet'));}
+  else if(st.focus&&st.sel){p.hidden=false;var q=doc.people[st.sel];
+    add(p,[h('h2',{text:q.name}),h('p',{'class':'small dim',text:years(q)})]);
+    var up=C.links(doc,st.sel,'up').map(function(l){return nameOf(l.id);}),dn=C.links(doc,st.sel,'down').map(function(l){return nameOf(l.id);});
+    add(p,[h('p',{text:up.length?'Stood with them: '+joinNames(up)+'.':'No one is recorded as standing with them.'}),h('p',{text:dn.length?'They stood with '+joinNames(dn)+'.':'They have not stood with anyone on record.'}),
+      h('div',{'class':'row'},btn('Open person',function(){go('person',st.sel);},'primary'),btn('Close',clearFocus,'quiet'))]);}
+}
+function clearFocus(){st.focus=false;st.selEv=null;st.sel=wide()?null:st.sel;render();}
+function eventCard(el,ev){add(el,[h('h2',{text:C.msLabel(ev)}),h('p',{},h('strong',{text:nameOf(ev.person)}),', '+C.dateText(ev.date)+(ev.place?', '+ev.place:'')),
+  h('ul',{'class':'chain'},ev.roles.map(function(r){return h('li',{},r.who?btn(nameOf(r.who),function(){choose(r.who);},'who'):h('span',{text:r.group}),r.who?C.roleLabel(ev,r):'');})),
+  ev.note?h('p',{'class':'small',text:ev.note}):null,h('div',{'class':'row'},btn('Edit',function(){openEvent({ev:ev.id});}),btn('Open '+nameOf(ev.person),function(){go('person',ev.person);}))]);}
+function years(p){var a=[];a.push(p.birth?'Born '+C.dateText(p.birth):'Birth year not known');if(p.death)a.push('died '+C.dateText(p.death));else if(p.status==='died')a.push('has died');else if(p.status==='living')a.push('living');
+  if(p.house&&doc.houses[p.house])a.push(doc.houses[p.house].label);return a.join(', ');}
+
+/* ---------- welcome ---------- */
+function welcome(v){var w=h('div',{'class':'page welcome'}),g=theme();
+  var svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 340 170');svg.setAttribute('aria-hidden','true');
+  var paths=[['M60 34C60 100 130 80 130 136','welcome'],['M170 34C170 100 130 80 130 136','welcome'],['M170 34C170 100 250 80 250 136','welcome'],['M280 34C280 90 130 70 138 136','affirm'],['M250 136C230 90 150 90 130 136','teach'],['M60 34C90 120 240 70 250 136','named']];
+  svg.innerHTML=paths.map(function(p){return'<path d="'+p[0]+'" fill="none" stroke="'+V.color(g,p[1])+'" stroke-width="3"/>';}).join('')+[[60,26],[170,26],[280,26],[130,144],[250,144]].map(function(c){return'<circle cx="'+c[0]+'" cy="'+c[1]+'" r="11" fill="'+g.node+'"/>';}).join('');
+  var file=fileInput();
+  var others=Object.keys(store.charts).filter(function(k){return k!==doc.id&&Object.keys(store.charts[k].people).length;});
+  add(w,[svg,h('h2',{text:'Who stood with whom'}),h('p',{text:'Chart godparents, sponsors, teachers and namesakes, across your families and their faiths.'}),
+    h('div',{'class':'actions'},btn('Start with me',startWithMe,'primary'),btn('See a sample',enterSample),btn('Open a file',function(){file.click();})),file,
+    others.length?h('p',{'class':'small'},btn('Go to another chart',openSettings,'quiet')):null,
+    h('p',{'class':'small dim',text:'Religion and children\'s names are private. This chart stays on this device until you share a file.'})]);
+  add(v,w);}
+function startWithMe(){modal('Start with me',function(s){var i=h('input',{type:'text',maxlength:60,'aria-label':'Your name'}),err=h('div',{'class':'err',role:'alert'});
+  function ok(){var n=i.value.trim();if(!n){err.textContent='Type your name.';return;}var p=C.newPerson(n);p.status='living';commit(function(d){d.people[p.id]=p;d.me=p.id;});st.sel=p.id;openEvent({person:p.id});}
+  i.addEventListener('keydown',function(e){if(e.key==='Enter')ok();});
+  add(s,[h('label',{text:'Your name'}),i,err,h('div',{'class':'actions'},btn('Next: a first milestone',ok,'primary'))]);});}
+function enterSample(){saveNow();ui.sample=true;doc=window.FLDemo.sample();resetView();go(wide()?'weave':'person');scheduleSave();closeModal();}
+function leaveSample(){ui.sample=false;doc=store.charts[store.cur]||C.emptyDoc();resetView();history.replaceState(null,'',location.pathname+location.search);st.view='person';render();scheduleSave();}
+function resetView(){undo=[];st.sel=null;st.selEv=null;st.focus=false;st.year=null;st.opened={};st.openAll=false;st.order=null;st.wx=null;st.pan=null;st.tl={zoom:1,all:false};st.expanded={};st.pathTo='';st.list={group:'',house:'',missing:''};st.legend='';st.chain='all';}
+
+/* ---------- legend ---------- */
+function legend(redo){var present={};C.threads(doc,{officiants:ui.officiants}).forEach(function(t){present[t.group]=1;});
+  if(st.legend&&!present[st.legend])st.legend='';
+  return h('div',{'class':'legend','aria-label':'Kinds of thread. Tap one to show only it.'},Object.keys(T.GROUPS).filter(function(g){return present[g];}).map(function(g){
+    var b=btn('',function(){st.legend=st.legend===g?'':g;$$('.legend button').forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-g')===st.legend);});redo();},null,{'data-g':g,'aria-pressed':String(st.legend===g)});
+    add(b,[swatch(g),T.GROUPS[g].label]);return b;}));}
+/* fade everything not linked to the chosen person or thread */
+function applyFocus(root){
+  var evs={},ppl={},on=false;
+  if(st.selEv&&doc.events[st.selEv]){on=true;var e=doc.events[st.selEv];evs[e.id]=1;ppl[e.person]=1;e.roles.forEach(function(r){if(r.who)ppl[r.who]=1;});}
+  else if(st.focus&&st.sel){on=true;ppl[st.sel]=1;C.threads(doc,{officiants:ui.officiants}).forEach(function(t){if(t.to===st.sel||t.from.indexOf(st.sel)>=0){evs[t.ev]=1;ppl[t.to]=1;t.from.forEach(function(f){ppl[f]=1;});}});}
+  $$('.th',root).forEach(function(g){var ids=g.getAttribute('data-ev').split(' '),f=on&&!ids.some(function(i){return evs[i];});
+    if(st.legend&&!ids.some(function(i){return doc.events[i]&&C.groupOf(doc.events[i])===st.legend;}))f=true;g.classList.toggle('faded',f);});
+  $$('.pp[data-p],.life',root).forEach(function(g){g.classList.toggle('faded',on&&!ppl[g.getAttribute('data-p')]);});
+  $$('.par',root).forEach(function(g){g.classList.toggle('faded',on);});
+}
+
+/* ---------- Weave ---------- */
+var weave=null;
+function weaveView(v){
+  var keep=st.focus?st.sel:null;
+  var model=V.weaveModel(doc,{officiants:ui.officiants,openAll:st.openAll,opened:st.opened,keep:keep});
+  var sig=JSON.stringify(model.g);
+  if(st.orderDoc!==doc.id){st.order=null;st.wx=null;st.pan=null;st.orderDoc=doc.id;st.sig=null;}
+  var changed=st.sig!==sig;
+  if(changed||!st.order){var res=V.weaveLayout(model,{seed:st.seed,start:st.order?st.order.rows.map(function(l){return l.map(function(u){return u.id;});}):null});st.order=res;st.sig=sig;}
+  var geo=V.weaveGeo(doc,model,st.order,nameOf),circ=C.circle(doc);
+  var from=st.wx,summary=Object.keys(doc.people).length+' people and '+model.threads.length+' promise threads. The List view has all of it as text.';
+  var stage=h('div',{'class':'stage'}),svg=document.createElementNS('http://www.w3.org/2000/svg','svg'),world=document.createElementNS('http://www.w3.org/2000/svg','g');
+  svg.setAttribute('role','img');svg.setAttribute('aria-label',summary);svg.setAttribute('font-family',V.FONT);svg.appendChild(world);
+  var size;
+  function draw(x){var d=V.weaveDraw(doc,model,geo,x,theme(),{officiants:ui.officiants,parentLines:ui.parents,circle:circ,nameOf:function(m){return model.collapsed[m]?m:nameOf(m);},threadLabel:threadLabel});world.innerHTML=d.body;size={w:d.w,h:d.h};}
+  draw(geo.x);
+  var zoomers=h('div',{'class':'zoomers'},btn('+',function(){zoomBy(1.3);},null,{'aria-label':'Zoom in'}),btn('\u2212',function(){zoomBy(1/1.3);},null,{'aria-label':'Zoom out'}),btn('Fit',fit));
+  var bar=h('div',{'class':'stagebtns'},Object.keys(model.collapsed).length?btn('Open all',function(){st.openAll=true;st.pan=null;render();}):null,
+    (st.openAll||Object.keys(st.opened).length)&&Object.keys(doc.people).length>60?btn('Collapse',function(){st.openAll=false;st.opened={};st.pan=null;render();}):null,
+    btn('Tidy again',function(){st.seed++;st.order=null;st.pan=null;render();}),btn(ui.officiants?'Hide officiants':'Show who officiated',function(){ui.officiants=!ui.officiants;scheduleSave();render();},null,{'aria-pressed':String(ui.officiants)}));
+  add(stage,[svg,bar,zoomers]);
+  var years_=yearBar(function(){paintYear(svg);});
+  add(v,[stage,years_,legend(function(){applyFocus(svg);})]);
+  weave={svg:svg,world:world};
+  function setView(){var p=st.pan;world.setAttribute('transform','translate('+p.x+' '+p.y+') scale('+p.k+')');world.classList.toggle('far',p.k<0.45);}
+  function fit(){var r=svg.getBoundingClientRect(),k=Math.max(0.15,Math.min(1.2,Math.min(r.width/size.w,(r.height-60)/size.h)));st.pan={k:k,x:(r.width-size.w*k)/2,y:Math.max(56,(r.height-size.h*k)/2)};setView();}
+  function zoomAt(f,cx,cy){var p=st.pan,k=Math.max(0.15,Math.min(3,p.k*f)),g=k/p.k;p.x=cx-(cx-p.x)*g;p.y=cy-(cy-p.y)*g;p.k=k;setView();}
+  function zoomBy(f){var r=svg.getBoundingClientRect();zoomAt(f,r.width/2,r.height/2);}
+  /* open readable: never so small that names vanish; Fit shows everything */
+  function open_(){fit();if(st.pan.k>=0.6)return;var r=svg.getBoundingClientRect(),id=center(),x=id&&geo.x[model.node[id]]!==undefined?geo.x[model.node[id]]:size.w/2;
+    st.pan={k:0.6,x:Math.min(12,Math.max(r.width-size.w*0.6-12,r.width/2-x*0.6)),y:56};if(size.w*0.6<r.width)st.pan.x=(r.width-size.w*0.6)/2;setView();}
+  if(!st.pan)open_();else setView();
+  function after(){applyFocus(svg);paintYear(svg);}
+  after();
+  st.wx=geo.x;
+  if(from&&changed&&!reduced()){var t0=performance.now();var step=function(t){if(!document.contains(svg))return;var k=Math.min(1,(t-t0)/350),x={};Object.keys(geo.x).forEach(function(m){var a=from[m]===undefined?geo.x[m]:from[m];x[m]=a+(geo.x[m]-a)*k;});draw(k<1?x:geo.x);after();if(k<1)requestAnimationFrame(step);};requestAnimationFrame(step);}
+  gestures(svg,{pan:function(dx,dy){st.pan.x+=dx;st.pan.y+=dy;setView();},zoom:function(f,cx,cy){var r=svg.getBoundingClientRect();zoomAt(f,cx-r.left,cy-r.top);},tap:pickAt});
+  svg.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pickAt(e.target);}});
+}
+function pickAt(target){
+  var g=target&&target.closest?target.closest('.pp,.th,.cap.coll'):null;
+  if(!g){if(st.focus||st.selEv)clearFocus();return;}
+  var u=g.getAttribute('data-u');
+  if(u){st.opened[u]=1;render();return;}
+  if(g.classList.contains('pp')){choose(g.getAttribute('data-p'));refocus('.pp[data-p="'+g.getAttribute('data-p')+'"]');return;}
+  var ids=g.getAttribute('data-ev').split(' ');
+  if(ids.length>1){var e=doc.events[ids[0]];st.opened={};st.openAll=true;st.sel=e.person;st.focus=true;render();return;}
+  st.selEv=ids[0];st.sel=doc.events[ids[0]].person;st.focus=false;render();refocus('.th[data-ev="'+ids[0]+'"]');}
+function refocus(sel){var el=$('#view '+sel);if(el&&el.focus)el.focus({preventScroll:true});}
+/* one pointer pans, two pinch, wheel zooms; a still press is a tap */
+function gestures(el,o){var pts={},n=0,moved=0,target=null,dist=0;
+  el.addEventListener('pointerdown',function(e){if(e.button>0)return;pts[e.pointerId]={x:e.clientX,y:e.clientY};n=Object.keys(pts).length;if(n===1){moved=0;target=e.target;}else moved=99;dist=0;});
+  el.addEventListener('pointermove',function(e){var p=pts[e.pointerId];if(!p)return;var dx=e.clientX-p.x,dy=e.clientY-p.y;moved+=Math.abs(dx)+Math.abs(dy);p.x=e.clientX;p.y=e.clientY;
+    var k=Object.keys(pts);if(moved>8&&el.setPointerCapture)try{el.setPointerCapture(e.pointerId);}catch(x){}
+    if(k.length===1){if(moved>8)o.pan(dx,dy);}else if(k.length===2){var a=pts[k[0]],b=pts[k[1]],d=Math.hypot(a.x-b.x,a.y-b.y);if(dist)o.zoom(d/dist,(a.x+b.x)/2,(a.y+b.y)/2);dist=d;o.pan(dx/2,dy/2);}});
+  function end(e){if(!pts[e.pointerId])return;delete pts[e.pointerId];dist=0;if(!Object.keys(pts).length&&e.type==='pointerup'&&moved<=8)o.tap(target);}
+  el.addEventListener('pointerup',end);el.addEventListener('pointercancel',end);
+  el.addEventListener('wheel',function(e){e.preventDefault();o.zoom(Math.exp(-e.deltaY*0.0015),e.clientX,e.clientY);},{passive:false});}
+
+/* ---------- year slider ---------- */
+function stops(){var s={};C.threads(doc,{officiants:ui.officiants}).forEach(function(t){if(t.date){s[C.year(t.date.lo)]=1;s[C.year(t.date.hi)]=1;}});return Object.keys(s).map(Number).sort(function(a,b){return a-b;});}
+function stopPlay(){if(st.playing){clearInterval(st.playing);st.playing=null;var b=$('#play');if(b)b.textContent='Play';}}
+var yearUI=null;
+function yearBar(paint){
+  var list=stops(),n=list.length,th=C.threads(doc,{officiants:ui.officiants}),undated=th.filter(function(t){return!t.date;}).length;
+  if(!n||list.indexOf(st.year)<0)st.year=null;
+  if(!n)return null;
+  var idx=function(){var i=st.year===null?n:list.indexOf(st.year);return i<0?n:i;};
+  var label=h('div',{'class':'yr'}),cap=h('div',{'class':'cap small dim'}),range=h('input',{type:'range',min:0,max:n,step:1,'aria-label':'Year',oninput:function(){stopPlay();set(+range.value);}});
+  function set(i){i=Math.max(0,Math.min(n,i));st.year=i===n?null:list[i];range.value=i;label.textContent=st.year===null?'All':String(st.year);
+    var count=st.year===null?th.length:th.filter(function(t){return t.date&&C.year(t.date.lo)===st.year;}).length;
+    cap.textContent=(st.year===null?'All years':String(st.year))+': '+count+(count===1?' thread':' threads');
+    range.setAttribute('aria-valuetext',cap.textContent);say(cap.textContent);paint();}
+  function play(){if(st.playing){stopPlay();return;}if(idx()>=n)set(0);else set(idx()+1);play_.textContent='Pause';st.playing=setInterval(function(){set(idx()+1);if(idx()>=n)stopPlay();},900);}
+  var play_=btn('Play',play,null,{id:'play'});
+  var bar=h('div',{'class':'yearbar'},play_,btn('\u2039',function(){stopPlay();set(idx()-1);},null,{'aria-label':'Step back'}),range,btn('\u203a',function(){stopPlay();set(idx()+1);},null,{'aria-label':'Step forward'}),label,
+    undated?btn(undated+(undated===1?' has':' have')+' no date',function(){st.list={group:'',house:'',missing:'date'};go('list');},'quiet'):null,cap);
+  var i0=idx();range.value=i0;label.textContent=st.year===null?'All':String(st.year);cap.textContent=st.year===null?'All years: '+th.length+' threads':String(st.year);
+  return bar;}
+function paintYear(svg){var y=st.year;
+  $$('.th',svg).forEach(function(g){var states=g.getAttribute('data-ev').split(' ').map(function(i){var d=doc.events[i]&&doc.events[i].date;return{s:C.sliderState(d,y),d:d};});
+    var solid=states.filter(function(x){return x.s==='solid';}),maybe=states.some(function(x){return x.s==='maybe';});
+    g.classList.toggle('later',!solid.length&&!maybe);g.classList.toggle('maybe',!solid.length&&maybe);
+    var fresh=y!==null&&solid.some(function(x){return C.year(x.d.hi)===y;});g.classList.toggle('fresh',fresh);g.classList.toggle('old',y!==null&&!!solid.length&&!fresh);});
+  $$('.pp[data-p]',svg).forEach(function(g){var p=doc.people[g.getAttribute('data-p')];g.classList.toggle('future',y!==null&&!!(p&&p.birth&&C.year(p.birth.lo)>y));});}
+
+/* ---------- Timeline ---------- */
+function timelineData(width){
+  var phone=!wide(),focusId=st.sel||(phone?center():null),ids=Object.keys(doc.people),only=phone&&!st.tl.all&&focusId;
+  if(only){var set={};set[focusId]=1;C.threads(doc,{officiants:ui.officiants}).forEach(function(t){if(t.to===focusId||t.from.indexOf(focusId)>=0){set[t.to]=1;t.from.forEach(function(f){set[f]=1;});}});ids=Object.keys(set);}
+  var nameW=phone?92:150;
+  return{ids:ids,only:only?focusId:null,phone:phone,nameW:nameW,opt:{ids:ids,width:width-nameW-2,zoom:st.tl.zoom,rh:phone?44:30,officiants:ui.officiants,nowYear:NOW,nameW:nameW,nameOf:nameOf,
+    short:function(p){var n=nameOf(p),a=Array.from(n),m=phone?11:19;return a.length>m?a.slice(0,m-1).join('')+'\u2026':n;},threadLabel:threadLabel}};}
+function timelineView(v){
+  var scroll=h('div',{'class':'tlscroll'}),width=v.clientWidth||window.innerWidth,data;
+  var top=h('div',{'class':'row',style:'padding:6px 8px'});
+  function draw(){
+    data=timelineData(width);var th=theme(),t=V.timeline(doc,th,data.opt),sx=scroll.scrollLeft,sy=scroll.scrollTop;
+    var mk=function(w,hh,body,cls,label){var d=h('div',{'class':cls});d.innerHTML='<svg width="'+w+'" height="'+hh+'" viewBox="0 0 '+w+' '+hh+'" font-family="'+V.FONT+'"'+(label?' role="img" aria-label="'+V.esc(label)+'"':'')+'>'+body+'</svg>';return d;};
+    var grid=h('div',{'class':'tl',style:'grid-template-columns:'+data.nameW+'px '+Math.ceil(t.w)+'px'},h('div',{'class':'tlcorner'}),mk(Math.ceil(t.w),26,t.head,'tlhead'),mk(data.nameW,t.h,t.names,'tlnames'),
+      mk(Math.ceil(t.w),t.h,t.body,'tlplot','Timeline of '+t.rows+' people by year. The List view has all of it as text.'));
+    clear(scroll);add(scroll,grid);scroll.scrollLeft=sx;scroll.scrollTop=sy;applyFocus(scroll);
+    return t;}
+  function zoom(f,cx){var old=st.tl.zoom,z=Math.max(1,Math.min(12,old*f));if(z===old)return;var r=scroll.getBoundingClientRect(),at=cx===undefined?r.width/2:cx-r.left,pos=scroll.scrollLeft+at-data.nameW;st.tl.zoom=z;draw();scroll.scrollLeft=pos*z/old-at+data.nameW;}
+  data=timelineData(width);
+  add(top,[btn('\u2212',function(){zoom(1/1.5);},null,{'aria-label':'Zoom out years'}),btn('+',function(){zoom(1.5);},null,{'aria-label':'Zoom in years'}),
+    btn('Fit',function(){st.tl.zoom=1;draw();scroll.scrollLeft=0;}),
+    data.phone?btn(data.only?'Show everyone':'Only '+nameOf(center()),function(){st.tl.all=!!data.only;render();}):null,
+    data.only?h('span',{'class':'small dim grow',text:nameOf(data.only)+' and the people they share a thread with'}):null]);
+  add(v,[top,scroll,legend(function(){applyFocus(scroll);}),h('p',{'class':'small dim',style:'text-align:center;padding:0 10px 6px',text:'Ring: stood with. Dot: the person it was for. Dotted line: birth year not known. Dotted ring: year is uncertain.'})]);
+  draw();
+  scroll.addEventListener('click',function(e){var g=e.target.closest('.pp,.th');if(!g){if(st.focus||st.selEv)clearFocus();return;}
+    if(g.classList.contains('pp')){choose(g.getAttribute('data-p'));return;}var id=g.getAttribute('data-ev');st.selEv=id;st.focus=false;st.sel=data.only||doc.events[id].person;render();});
+  scroll.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.closest('.pp,.th')){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});
+  var pinch=0;
+  scroll.addEventListener('touchstart',function(e){pinch=e.touches.length===2?Math.abs(e.touches[0].clientX-e.touches[1].clientX):0;},{passive:true});
+  scroll.addEventListener('touchmove',function(e){if(e.touches.length!==2||!pinch)return;e.preventDefault();var a=e.touches[0],b=e.touches[1],d=Math.abs(a.clientX-b.clientX);if(d>10&&pinch>10){zoom(d/pinch,(a.clientX+b.clientX)/2);pinch=d;}},{passive:false});
+  scroll.addEventListener('wheel',function(e){if(!e.ctrlKey)return;e.preventDefault();zoom(Math.exp(-e.deltaY*0.004),e.clientX);},{passive:false});
+}
+
+/* ---------- Person ---------- */
+function personInto(el,id,inPanel){
+  if(!id)return;var p=doc.people[id];
+  var card=h('div',{'class':'card'},h('h2',{text:p.name+(doc.me===id?' (you)':'')}),h('p',{'class':'small dim',text:years(p)}),p.note?h('p',{'class':'small',text:p.note}):null);
+  var evs=Object.keys(doc.events).map(function(k){return doc.events[k];}).filter(function(e){return e.person===id;}).sort(function(a,b){return(a.date?C.year(a.date.lo):9999)-(b.date?C.year(b.date.lo):9999);});
+  evs.forEach(function(e){var who=e.roles.filter(function(r){return ui.officiants||!C.isOfficiant(e,r);}).map(function(r){return r.who?nameOf(r.who)+' ('+C.roleLabel(e,r)+')':r.group;});
+    add(card,h('div',{'class':'ms'},swatch(C.groupOf(e)),h('div',{},h('strong',{text:C.msLabel(e)}),', '+C.dateText(e.date),h('div',{'class':'small',text:who.length?who.join(', '):'No one recorded'}),e.note?h('div',{'class':'small dim',text:e.note}):null),btn('Edit',function(){openEvent({ev:e.id});},'quiet',{'aria-label':'Edit '+C.msLabel(e)})));});
+  add(card,h('div',{'class':'row',style:'margin-top:8px'},btn('Add milestone',function(){openEvent({person:id});},'primary'),btn('They stood with...',function(){openStoodWith(id);}),btn('Edit person',function(){openPerson(id);})));
+  var present={};Object.keys(doc.events).forEach(function(k){present[C.groupOf(doc.events[k])]=1;});
+  var filter=select('Chain filter',[['all','All milestones']].concat(Object.keys(T.GROUPS).filter(function(g){return present[g];}).map(function(g){return[g,T.GROUPS[g].label+' only'];})),st.chain,function(v){st.chain=v;render();});
+  function side(dir,title,empty){
+    var tree=C.walk(doc,id,dir,1,st.chain,st.expanded);
+    function list(node){return h('ul',{'class':'chain'},node.kids.map(function(k){
+      var li=h('li',{'data-walk':k.id});li.style.borderLeftColor=V.color(theme(),C.groupOf(doc.events[k.via[0].ev]));
+      var what=k.via.map(function(v){var e=doc.events[v.ev];return C.msLabel(e)+', '+C.dateText(e.date)+': '+C.roleLabel(e,v.role);}).join('; ');
+      if(k.seen){add(li,[btn(nameOf(k.id)+', already shown above',function(){choose(k.id);},'who'),h('div',{'class':'small dim',text:what})]);return li;}
+      add(li,[btn(nameOf(k.id),function(){choose(k.id);},'who'),h('div',{'class':'small',text:what})]);
+      if(k.more)add(li,btn(dir==='up'?'Show who stood with '+nameOf(k.id):'Show who '+nameOf(k.id)+' stood with',function(){st.expanded[dir+k.id]=1;render();},'quiet'));
+      if(k.kids.length)add(li,list(k));return li;}));}
+    return h('section',{'data-side':dir},h('h3',{text:title}),tree.kids.length?list(tree):h('p',{'class':'small dim',text:empty}));}
+  var pathBox=h('div');
+  function drawPath(){clear(pathBox);if(!st.pathTo||!doc.people[st.pathTo])return;var steps=C.shortestPath(doc,id,st.pathTo);
+    if(!steps){add(pathBox,h('p',{'class':'small dim',text:'No connection is recorded yet.'}));return;}add(pathBox,h('ol',{'class':'chain'},steps.map(function(s){return h('li',{text:C.stepText(doc,s)});})));}
+  var pathSel=select('How are they connected?',[['','Pick a second person']].concat(people().filter(function(q){return q!==id;}).map(function(q){return[q,whoLabel(q)];})),st.pathTo,function(v){st.pathTo=v;drawPath();});
+  drawPath();
+  if(!inPanel&&people().length>1)add(el,h('div',{'class':'row'},h('label',{text:'Person',style:'margin:0'}),h('div',{'class':'grow'},select('Person shown',people().map(function(q){return[q,whoLabel(q)];}),id,function(v){choose(v);}))));
+  add(el,[card,h('label',{text:'Follow the chain'}),filter,side('up','Who stood with them','No one is recorded yet.'),side('down','Who they stood with','No one is recorded yet.'),h('h3',{text:'How are they connected?'}),pathSel,pathBox]);
+}
+
+/* ---------- List ---------- */
+function listView(v){
+  var page=h('div',{'class':'page'}),f=st.list,body=h('div'),count=h('p',{'class':'small dim','aria-live':'polite'});
+  var present={};Object.keys(doc.events).forEach(function(k){present[C.groupOf(doc.events[k])]=1;});
+  var missingWho=function(e){return!e.roles.length;};
+  function draw(){clear(body);var all=Object.keys(doc.events).map(function(k){return doc.events[k];}).filter(function(e){var p=doc.people[e.person];
+      return(!f.group||C.groupOf(e)===f.group)&&(!f.house||p.house===f.house||e.roles.some(function(r){return r.who&&doc.people[r.who].house===f.house;}))&&(f.missing!=='date'||!e.date)&&(f.missing!=='who'||missingWho(e));});
+    all.sort(function(a,b){return nameOf(a.person).localeCompare(nameOf(b.person))||(a.date?C.year(a.date.lo):9999)-(b.date?C.year(b.date.lo):9999);});
+    count.textContent=all.length+(all.length===1?' entry':' entries');
+    all.forEach(function(e){var b=btn('',function(){openEvent({ev:e.id});},'entry',{'data-ev':e.id});
+      add(b,[swatch(C.groupOf(e)),' ',h('strong',{text:nameOf(e.person)}),h('div',{text:C.msLabel(e)+' ('+T.pack(e.tradition).label+'), '+C.dateText(e.date)}),
+        h('div',{'class':'small dim',text:e.roles.length?'Stood with them: '+e.roles.map(function(r){return r.who?nameOf(r.who)+' ('+C.roleLabel(e,r)+')':r.group;}).join(', '):'No one recorded'})]);add(body,b);});
+    var lonely=people().filter(function(p){return!Object.keys(doc.events).some(function(k){var e=doc.events[k];return e.person===p||e.roles.some(function(r){return r.who===p;});});});
+    if(!f.group&&!f.missing&&!f.house&&lonely.length)add(body,[h('h3',{text:'No milestones yet'}),h('div',{'class':'chips'},lonely.map(function(p){return btn(nameOf(p),function(){go('person',p);});}))]);}
+  add(page,[h('h2',{text:'Every milestone'}),h('div',{'class':'row'},
+    h('div',{'class':'grow'},select('Filter by kind',[['','All kinds']].concat(Object.keys(T.GROUPS).filter(function(g){return present[g];}).map(function(g){return[g,T.GROUPS[g].label];})),f.group,function(x){f.group=x;draw();})),
+    h('div',{'class':'grow'},select('Filter by household',[['','All households']].concat(Object.keys(doc.houses).map(function(k){return[k,doc.houses[k].label];})),f.house,function(x){f.house=x;draw();})),
+    h('div',{'class':'grow'},select('Filter by what is missing',[['','Complete or not'],['date','Missing a date'],['who','Missing who']],f.missing,function(x){f.missing=x;draw();}))),count,body]);
+  draw();add(v,page);
+}
+
+/* ---------- files ---------- */
+function download(name,blob){var a=h('a',{href:URL.createObjectURL(blob),download:name});document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);document.body.removeChild(a);},4000);}
+function deliver(name,blob){var file=null;try{file=new File([blob],name,{type:blob.type});}catch(e){}
+  if(file&&!wide()&&navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file],title:name}).catch(function(e){if(e&&e.name!=='AbortError')download(name,blob);});}else download(name,blob);}
+function nameModeSelect(){return select('Names in the file',[['full','Full names'],['initials','Initials only'],['hidden','Names hidden (Person 1)']],'full');}
+var PRIVACY='Religion and children\'s names are private. This chart stays on this device until you share a file.';
+function openExport(){modal('Export',function(s){var mode=nameModeSelect();add(s,[h('label',{text:'Names'}),mode,h('p',{'class':'small dim',text:'Initials and hidden also leave out notes, places, months and days.'}),h('p',{'class':'small',text:PRIVACY}),
+  h('div',{'class':'actions'},btn('Export file',function(){var d=C.exportDoc(doc,mode.value);delete d.sample;var date=new Date().toISOString().slice(0,10);deliver('faith-lineage-'+date+'.json',new Blob([JSON.stringify(d)],{type:'application/json'}));closeModal();},'primary'))]);});}
+function fileInput(){var f=h('input',{type:'file',accept:'.json,application/json','aria-label':'Open a file',hidden:true,onchange:function(){var file=f.files[0];f.value='';if(!file)return;
+  if(file.size>5*1024*1024){toast('That file is over 5 MB.');return;}
+  var r=new FileReader();r.onload=function(){var d;try{d=C.sanitize(JSON.parse(r.result));}catch(e){toast(e instanceof SyntaxError?'That file could not be read.':e.message);return;}askImport(d);};r.readAsText(file);}});return f;}
+function askImport(inc){
+  if(!Object.keys(doc.people).length){separate(inc);return;}
+  modal('Open this file',function(s){add(s,[h('p',{text:'"'+inc.name+'" has '+Object.keys(inc.people).length+' people.'}),
+    h('div',{'class':'actions'},btn('Open as a separate chart',function(){separate(inc);}),btn('Merge into this one',function(){askMatches(inc);},'primary'))]);});}
+function separate(inc){saveNow();if(store.charts[inc.id]||inc.id==='sample')inc.id=C.newId();store.charts[inc.id]=inc;store.cur=inc.id;ui.sample=false;doc=inc;resetView();closeModal();go(wide()?'weave':'person');scheduleSave();toast('Opened '+inc.name+'.');}
+function askMatches(inc){
+  var found=C.matchPeople(doc,inc),answer={};
+  if(!found.length){finish();return;}
+  function card(d,id){var p=d.people[id],ev=Object.keys(d.events).filter(function(k){return d.events[k].person===id;}).map(function(k){var e=d.events[k];return C.msLabel(e)+' '+C.dateText(e.date);});
+    return h('div',{'class':'card'},h('strong',{text:p.name}),h('div',{'class':'small',text:p.birth?'Born '+C.dateText(p.birth):'Birth year not known'}),h('div',{'class':'small dim',text:ev.join(', ')||'No milestones'}));}
+  modal('Same people?',function(s){add(s,h('p',{'class':'small dim',text:'Nothing is merged on a name alone. Anything you leave undecided stays as two people.'}));
+    found.forEach(function(m,i){var row=h('div',{'class':'step','data-match':i},h('div',{'class':'pair'},h('div',{},h('div',{'class':'small dim',text:'Yours'}),card(doc,m.a)),h('div',{},h('div',{'class':'small dim',text:'In the file'}),card(inc,m.b))),h('div',{'class':'small dim',text:'Suggested: '+m.why}));
+      var btns=h('div',{'class':'chips'},[['same','Same person'],['diff','Different people'],['later','Decide later']].map(function(o){var b=btn(o[1],function(){answer[i]=o[0];$$('button',btns).forEach(function(x){x.setAttribute('aria-pressed',x===b);});});return b;}));
+      add(row,btns);add(s,row);});
+    add(s,h('div',{'class':'actions'},btn('Merge',finish,'primary')));});
+  function finish(){var same={};found.forEach(function(m,i){if(answer[i]==='same')same[m.b]=m.a;});
+    var r=C.mergeDocs(doc,inc,same);if(C.wouldLoop(r.doc)){toast('Those choices would make someone their own ancestor. Check the matches.');return;}
+    snapshot();r.doc.sample=doc.sample;r.doc.id=doc.id;r.doc.name=doc.name;doc=r.doc;doc.updatedAt=Date.now();fixSel();scheduleSave();render();
+    modal('Merged',function(s){add(s,[h('p',{text:'Added '+r.added+', combined '+r.combined+', to check '+r.check.length+'.'}),r.check.length?h('div',{},h('h3',{text:'Check these'}),h('ul',{'class':'chain'},r.check.map(function(t){return h('li',{text:t});}))):null,
+      h('div',{'class':'actions'},btn('Undo',doUndo),btn('Done',closeModal,'primary'))]);});}
+}
+
+/* ---------- poster ---------- */
+function makePoster(kind,mode,done){
+  var real=doc,shown=doc,th=theme(),title=mode==='full'?doc.name:'Faith Lineage';
+  if(mode!=='full'){shown=C.exportDoc(doc,mode);}
+  var d,body,w,hh;
+  try{doc=shown;
+    if(kind==='weave'){var model=V.weaveModel(doc,{officiants:ui.officiants,openAll:true,opened:{},keep:null}),ord=V.weaveLayout(model,{seed:st.seed}),geo=V.weaveGeo(doc,model,ord,nameOf);
+      d=V.weaveDraw(doc,model,geo,geo.x,th,{officiants:ui.officiants,parentLines:ui.parents,circle:C.circle(doc),nameOf:nameOf,threadLabel:threadLabel});body=d.body;w=d.w;hh=d.h;}
+    else{var opt={ids:Object.keys(doc.people),width:1400,zoom:1,rh:30,officiants:ui.officiants,nowYear:NOW,nameW:160,nameOf:nameOf,short:function(p){return V.short(nameOf(p));},threadLabel:threadLabel};
+      d=V.timeline(doc,th,opt);body='<g>'+'<g transform="translate(160 0)">'+d.head+'</g><g transform="translate(0 26)">'+d.names+'</g><g transform="translate(160 26)">'+d.body+'</g></g>';w=d.w+160;hh=d.h+26;}
+    var groups={};C.threads(doc,{officiants:ui.officiants}).forEach(function(t){groups[t.group]=1;});
+  }finally{doc=real;}
+  var W=Math.max(w,720),top=70,lx=20,leg='';
+  Object.keys(T.GROUPS).forEach(function(g){if(!groups[g])return;leg+='<path d="M'+lx+' 55h34" stroke="'+V.color(th,g)+'" stroke-width="3.2"'+V.dash(g)+'/><text x="'+(lx+42)+'" y="60" font-size="13" fill="'+th.ink+'">'+V.esc(T.GROUPS[g].label)+'</text>';lx+=60+V.measure(T.GROUPS[g].label,400,13);});
+  var H=hh+top,scale=Math.min(2,4096/Math.max(W,H));
+  var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+Math.round(W*scale)+'" height="'+Math.round(H*scale)+'" viewBox="0 0 '+W+' '+H+'" font-family="'+V.FONT+'"><rect width="'+W+'" height="'+H+'" fill="'+th.bg+'"/><text x="20" y="32" font-size="22" font-weight="700" fill="'+th.ink+'">'+V.esc(title)+'</text>'+leg+'<g transform="translate('+((W-w)/2)+' '+top+')">'+body+'</g></svg>';
+  var img=new Image();img.onload=function(){var c=document.createElement('canvas');c.width=img.width;c.height=img.height;c.getContext('2d').drawImage(img,0,0);c.toBlob(function(b){if(b)done(b);else toast('This device could not make the picture.');},'image/png');};
+  img.onerror=function(){toast('This device could not make the picture.');};img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);}
+function openPoster(){modal('Poster',function(s){var kind=select('Picture',[['weave','Weave'],['timeline','Timeline']],st.view==='timeline'?'timeline':'weave'),mode=nameModeSelect();
+  add(s,[h('label',{text:'Picture'}),kind,h('label',{text:'Names'}),mode,h('p',{'class':'small',text:PRIVACY}),h('div',{'class':'actions'},btn('Print this view',function(){closeModal();window.print();}),btn('Save picture',function(){makePoster(kind.value,mode.value,function(b){deliver('faith-lineage-'+kind.value+'.png',b);});closeModal();},'primary'))]);});}
+
+/* ---------- settings ---------- */
+function openSettings(){modal('Settings',function(s){
+  function check(label,val,fn){var c=h('input',{type:'checkbox',checked:val,onchange:function(){fn(c.checked);scheduleSave();render();}});return h('label',{'class':'check'},c,label);}
+  var file=fileInput();
+  add(s,[h('label',{text:'Appearance'}),select('Appearance',[['','Follow this device'],['dark','Dark'],['light','Light']],ui.theme||'',function(v){ui.theme=v||null;scheduleSave();render();}),
+    check('Show who officiated',ui.officiants,function(v){ui.officiants=v;}),check('Show parent lines on the Weave',ui.parents,function(v){ui.parents=v;})]);
+  if(!doc.sample){var nm=h('input',{type:'text',maxlength:80,'aria-label':'Chart name',value:doc.name,onchange:function(){var v=nm.value.trim();if(v){doc.name=v;doc.updatedAt=Date.now();scheduleSave();openSettings();}}});
+    add(s,[h('h3',{text:'This chart'}),h('label',{text:'Chart name'}),nm]);}
+  var ks=Object.keys(store.charts);
+  if(ks.length){add(s,h('h3',{text:'Charts'}));ks.forEach(function(k){var c=store.charts[k],cur=!doc.sample&&k===doc.id;
+    add(s,h('div',{'class':'ms'},h('div',{text:c.name+' ('+Object.keys(c.people).length+' people)'+(cur?', open now':'')}),cur?null:btn('Switch',function(){saveNow();ui.sample=false;doc=store.charts[k];store.cur=k;resetView();closeModal();go(wide()?'weave':'person');render();scheduleSave();}),
+      btn('Delete',function(e){var b=e.target;if(!b.getAttribute('data-sure')){b.setAttribute('data-sure','1');b.textContent='Tap again to delete';return;}
+        delete store.charts[k];if(doc.id===k){doc=C.emptyDoc();store.cur=Object.keys(store.charts)[0]||null;if(store.cur)doc=store.charts[store.cur];resetView();}scheduleSave();render();openSettings();},'danger')));});}
+  add(s,[h('div',{'class':'row',style:'margin-top:8px'},btn('New chart',function(){saveNow();ui.sample=false;doc=C.emptyDoc('Chart '+(Object.keys(store.charts).length+1));store.cur=doc.id;resetView();closeModal();render();}),
+      doc.sample?btn('Clear sample',function(){closeModal();leaveSample();}):btn('See the sample',enterSample),btn('Undo last change',doUndo,null,{disabled:!undo.length})),
+    h('h3',{text:'Share'}),h('p',{'class':'small',text:PRIVACY}),h('div',{'class':'row'},btn('Export a file',openExport),btn('Open a file',function(){file.click();}),btn('Poster or print',openPoster),file),
+    h('h3',{text:'About'}),h('p',{'class':'small',text:'Faith Lineage records who stood with whom. It offers notes, never rulings. Ask your own clergy. Nothing you enter is sent anywhere.'}),
+    T.PACKS.filter(function(p){return p.src.length;}).map(function(p){return h('details',{},h('summary',{'class':'btn small',text:p.label+': sources'}),h('p',{'class':'small dim',text:p.line}),h('ul',{'class':'chain'},p.src.map(function(u){return h('li',{'class':'small'},h('a',{href:u,target:'_blank',rel:'noopener',text:u.replace(/^https:\/\//,'')}));})));})]);
+});}
+
+/* ---------- start ---------- */
+function start(){
+  load();
+  $('#addBtn').addEventListener('click',function(){var fromPerson=(st.view==='person'||st.focus)&&st.sel?st.sel:null;openEvent({person:fromPerson});});
+  $('#gear').addEventListener('click',openSettings);
+  var search=$('#search'),results=$('#results');
+  search.addEventListener('input',function(){clear(results);var q=C.norm(search.value);if(!q){results.hidden=true;return;}
+    var m=people().filter(function(p){return C.norm(nameOf(p)).indexOf(q)>=0;}).slice(0,8);
+    add(results,m.length?m.map(function(p){return btn(whoLabel(p),function(){search.value='';results.hidden=true;st.tl.all=false;if(st.view==='list')go('person',p);else{choose(p);if(st.view==='person')go('person',p);}});}):h('p',{'class':'small dim',style:'padding:10px',text:'No one by that name.'}));results.hidden=false;});
+  search.addEventListener('keydown',function(e){if(e.key==='Enter'){var b=$('button',results);if(b)b.click();}});
+  document.addEventListener('click',function(e){if(!e.target.closest('.search'))results.hidden=true;});
+  $('#modal').addEventListener('click',function(e){if(e.target.id==='modal'&&!$('#sheet input[type=text]'))closeModal();});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){if(!results.hidden){results.hidden=true;return;}if(!$('#modal').hidden)closeModal();else if(st.focus||st.selEv)clearFocus();}
+    if(e.key==='Tab'&&!$('#modal').hidden){var f=$$('button,input,select,textarea,a[href],summary',$('#sheet')).filter(function(x){return!x.disabled&&x.offsetParent!==null;});if(!f.length)return;
+      var i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus();}else if(!e.shiftKey&&(i===f.length-1||i<0)){e.preventDefault();f[0].focus();}}});
+  window.addEventListener('hashchange',route);
+  var w0=window.innerWidth,rt=null;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){if(Math.abs(window.innerWidth-w0)<40)return;w0=window.innerWidth;st.pan=null;render();},200);});
+  if(window.matchMedia){var mq=matchMedia('(prefers-color-scheme: light)');if(mq.addEventListener)mq.addEventListener('change',function(){if(!ui.theme)render();});}
+  route();
+}
+start();
+})();
+</script>
+</body>
+</html>
