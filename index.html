@@ -436,7 +436,7 @@ function shortestPath(doc,a,b){if(!doc.people[a]||!doc.people[b])return null;var
 function stepText(doc,s){var n=function(i){return doc.people[i].name;};
   if(s.type==='parent')return n(s.who)+' is a parent of '+n(s.person)+'.';
   if(s.type==='partner')return n(s.who)+' and '+n(s.person)+' are partners.';
-  var e=doc.events[s.ev];return n(s.who)+' stood with '+n(s.person)+' ('+msLabel(e)+', '+dateText(e.date)+': '+roleLabel(e,s.role)+').';}
+  var e=doc.events[s.ev];return n(s.who)+' stood with '+n(s.person)+' ('+msLabel(e)+', '+dateText(e.date)+(e.place?', '+e.place:'')+': '+roleLabel(e,s.role)+').';}
 
 /* ---- notes, not rules ---- */
 var ASK=' Ask your own clergy.';
@@ -605,6 +605,7 @@ function sample(){
   ev('sam','muslim','ijazah',2004,[['ham','teacher']],{note:'Hafs from Asim'});
   ev('ama','muslim','ijazah',2021,[['sam','teacher']],{note:'Hafs from Asim'});
   ev('ama','muslim','newborn',2006,[['ham','adhan'],['kar','aqiqah']]);
+  [['e1','St. Brigid parish'],['e2','St. Brigid parish'],['e5','Santa Rosa parish'],['e8','Millbrook']].forEach(function(x){d.events[x[0]].place=x[1];});
   d.me='vera';d.updatedAt=t;return C.prune(d);
 }
 var api={sample:sample};
@@ -825,7 +826,7 @@ function whoLabel(id){var p=doc.people[id],bits=[];if(p.birth)bits.push('born '+
 function mostConnected(){var c=C.circle(doc),got={};C.threads(doc,{}).forEach(function(t){t.from.concat([t.to]).forEach(function(p){got[p]=(got[p]||0)+1;});});return people().sort(function(a,b){return(got[b]||0)-(got[a]||0)||(c[b]||0)-(c[a]||0);})[0]||null;}
 function center(){return st.sel||(doc.me&&doc.people[doc.me]?doc.me:mostConnected());}
 function joinNames(a){return a.length<2?(a[0]||''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];}
-function evSummary(e){var who=e.roles.map(function(r){return r.who?nameOf(r.who)+' ('+C.roleLabel(e,r)+')':r.group;}).filter(Boolean);return C.msLabel(e)+', '+C.dateText(e.date)+(who.length?': '+joinNames(who):': no one recorded');}
+function evSummary(e){var who=e.roles.map(function(r){return r.who?nameOf(r.who)+' ('+C.roleLabel(e,r)+')':r.group;}).filter(Boolean);return C.msLabel(e)+', '+C.dateText(e.date)+at(e)+(who.length?': '+joinNames(who):': no one recorded');}
 function threadLabel(t){var ev=doc.events[t.ev||t.evs[0]];if(t.evs&&t.evs.length>1)return t.evs.length+' milestones between households';return nameOf(ev.person)+', '+evSummary(ev);}
 function themeName(){return ui.theme||(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');}
 function theme(){return V.THEMES[themeName()];}
@@ -881,6 +882,9 @@ function namePicker(label,o){
 function resolve(d,v,made){if(!v)return null;if(v.id)return v.id;var k=C.norm(v.name)||v.name;if(made[k])return made[k];var p=C.newPerson(v.name.slice(0,60));d.people[p.id]=p;return made[k]=p.id;}
 
 /* ---------- add or edit a milestone ---------- */
+var LOCATION='Location (city, parish or place of worship)';
+function locationInput(value){return h('input',{type:'text',maxlength:100,'aria-label':LOCATION,placeholder:'Optional',value:value||''});}
+function at(e){return e.place?', '+e.place:'';}
 function openEvent(o){
   o=o||{};var ev=o.ev?doc.events[o.ev]:null;
   var trad=ev?ev.tradition:ui.trad,type=ev?ev.type:T.pack(trad).ms[0].id,dismissed={},rows=[],whoP,dateP,placeI,noteI,labelI,rolesBox,notesBox,errBox,msSel;
@@ -894,13 +898,13 @@ function openEvent(o){
     fillMs();
     dateP=dateField('Date'+(type==='mitzvah'?' of the celebration':''),ev?ev.date:null);
     labelI=h('input',{type:'text',maxlength:60,'aria-label':'Your own name for this milestone',placeholder:'Optional',value:ev?ev.label:''});
-    placeI=h('input',{type:'text',maxlength:100,'aria-label':'Place',value:ev?ev.place:''});
+    placeI=locationInput(ev?ev.place:'');
     noteI=h('textarea',{rows:2,maxlength:1000,'aria-label':'Note'},ev?ev.note:'');
     rolesBox=h('div');notesBox=h('div');errBox=h('div',{'class':'err',role:'alert'});
     add(s,[h('div',{'class':'step'},h('h3',{text:'1. Who?'}),whoP.el),
-      h('div',{'class':'step'},h('h3',{text:'2. What?'}),h('label',{text:'Tradition'}),tradSel,packLine,h('label',{text:'Milestone'}),msSel,dateP.el),
+      h('div',{'class':'step'},h('h3',{text:'2. What?'}),h('label',{text:'Tradition'}),tradSel,packLine,h('label',{text:'Milestone'}),msSel,dateP.el,h('label',{text:LOCATION}),placeI),
       h('div',{'class':'step'},h('h3',{text:'3. Who stood with them?'}),rolesBox),notesBox,
-      h('details',{},h('summary',{'class':'btn',text:'Place, note, own title'}),h('label',{text:'Place'}),placeI,h('label',{text:'Note'+(type==='ijazah'?' (such as the reading, Hafs from Asim)':'')}),noteI,h('label',{text:'Your own name for this milestone'}),labelI),
+      h('details',{},h('summary',{'class':'btn',text:'Note, own title'}),h('label',{text:'Note'+(type==='ijazah'?' (such as the reading, Hafs from Asim)':'')}),noteI,h('label',{text:'Your own name for this milestone'}),labelI),
       errBox,h('div',{'class':'actions'},ev?btn('Delete',function(b){var t=b.target;if(t.getAttribute('data-sure')){commit(function(d){delete d.events[ev.id];bury(d,ev.id);},'Milestone deleted.');closeModal();}else{t.setAttribute('data-sure','1');t.textContent='Tap again to delete';}},'danger'):null,
         ev?null:btn('Save and add another',function(){save(true);}),btn('Save',function(){save(false);},'primary'))]);
     if(ev)ev.roles.forEach(function(r){addRow(T.roleDef(ev.tradition,ev.type,r.role),r);});
@@ -961,16 +965,16 @@ function openStoodWith(sponsor){
     function fillMs(){var l=T.pack(trad).ms.filter(function(m){return m.roles.some(function(r){return!(r[2]&&r[2].indexOf('g')>=0);});});ms=l[0].id;clear(msSel);add(msSel,opts(l.map(function(m){return[m.id,m.label];}),ms));fillRole();}
     function fillRole(){var l=T.milestone(trad,ms).roles.filter(function(r){return!(r[2]&&r[2].indexOf('g')>=0);});role=l[0][0];clear(roleSel);add(roleSel,opts(l.map(function(r){return[r[0],r[1]];}),role));}
     fillMs();
-    var pick=namePicker('Name',{exclude:function(){return[sponsor];}}),dp=dateField('Date (for this one)',null),listBox=h('div'),err=h('div',{'class':'err',role:'alert'}),dpBox=h('div',{},dp.el);
-    function push(){var v=pick.get();if(!v)return false;list.push({v:v,date:dp.get()});pick.input.value='';pick.refresh();dp=dateField('Date (for this one)',null);clear(dpBox);add(dpBox,dp.el);draw();return true;}
-    function draw(){clear(listBox);list.forEach(function(x,i){add(listBox,h('div',{'class':'ms'},h('div',{text:(x.v.id?nameOf(x.v.id):x.v.name)+', '+C.dateText(x.date)}),btn('Take off',function(){list.splice(i,1);draw();},'quiet')));});}
+    var pick=namePicker('Name',{exclude:function(){return[sponsor];}}),dp=dateField('Date (for this one)',null),listBox=h('div'),err=h('div',{'class':'err',role:'alert'}),dpBox=h('div',{},dp.el),loc=locationInput('');
+    function push(){var v=pick.get();if(!v)return false;list.push({v:v,date:dp.get(),place:loc.value.trim()});loc.value='';pick.input.value='';pick.refresh();dp=dateField('Date (for this one)',null);clear(dpBox);add(dpBox,dp.el);draw();return true;}
+    function draw(){clear(listBox);list.forEach(function(x,i){add(listBox,h('div',{'class':'ms'},h('div',{text:(x.v.id?nameOf(x.v.id):x.v.name)+', '+C.dateText(x.date)+at(x)}),btn('Take off',function(){list.splice(i,1);draw();},'quiet')));});}
     pick.input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();push();pick.input.focus();}});
-    add(s,[h('label',{text:'Tradition'}),tradSel,h('label',{text:'Milestone'}),msSel,h('label',{text:'Their role'}),roleSel,h('div',{'class':'step'},pick.el,dpBox,btn('Add to the list',function(){push();pick.input.focus();})),listBox,err,
+    add(s,[h('label',{text:'Tradition'}),tradSel,h('label',{text:'Milestone'}),msSel,h('label',{text:'Their role'}),roleSel,h('div',{'class':'step'},pick.el,dpBox,h('label',{text:LOCATION+', for this one'}),loc,btn('Add to the list',function(){push();pick.input.focus();})),listBox,err,
       h('div',{'class':'actions'},btn('Save all',function(){push();if(!list.length){err.textContent='Add at least one name.';return;}
         commit(function(d){var made={},once=T.milestone(trad,ms).once;list.forEach(function(x){var p=resolve(d,x.v,made);if(p===sponsor)return;
           var e=once&&Object.keys(d.events).map(function(k){return d.events[k];}).filter(function(e){return e.person===p&&e.type===ms&&e.tradition===trad;})[0];
-          if(!e){e={id:C.newId(),person:p,tradition:trad,type:ms,label:'',date:x.date,place:'',note:'',roles:[]};d.events[e.id]=e;}
-          if(!e.date)e.date=x.date;if(!e.roles.some(function(r){return r.who===sponsor&&r.role===role;}))e.roles.push({who:sponsor,group:'',role:role,label:''});touch(e);});ui.trad=trad;},'Saved.');
+          if(!e){e={id:C.newId(),person:p,tradition:trad,type:ms,label:'',date:x.date,place:x.place,note:'',roles:[]};d.events[e.id]=e;}
+          if(!e.date)e.date=x.date;if(!e.place)e.place=x.place;if(!e.roles.some(function(r){return r.who===sponsor&&r.role===role;}))e.roles.push({who:sponsor,group:'',role:role,label:''});touch(e);});ui.trad=trad;},'Saved.');
         closeModal();},'primary'))]);
   });}
 
@@ -1064,7 +1068,7 @@ function panel(){var p=$('#panel');clear(p);p.hidden=true;
       h('div',{'class':'row'},btn('Open person',function(){go('person',st.sel);},'primary'),btn('Close',clearFocus,'quiet'))]);}
 }
 function clearFocus(){st.focus=false;st.selEv=null;st.sel=wide()?null:st.sel;render();}
-function eventCard(el,ev){add(el,[h('h2',{text:C.msLabel(ev)}),h('p',{},h('strong',{text:nameOf(ev.person)}),', '+C.dateText(ev.date)+(ev.place?', '+ev.place:'')),
+function eventCard(el,ev){add(el,[h('h2',{text:C.msLabel(ev)}),h('p',{},h('strong',{text:nameOf(ev.person)}),', '+C.dateText(ev.date)+at(ev)),
   h('ul',{'class':'chain'},ev.roles.map(function(r){return h('li',{},r.who?btn(nameOf(r.who),function(){choose(r.who);},'who'):h('span',{text:r.group}),r.who?C.roleLabel(ev,r):'');})),
   ev.note?h('p',{'class':'small',text:ev.note}):null,h('div',{'class':'row'},btn('Edit',function(){openEvent({ev:ev.id});}),btn('Open '+nameOf(ev.person),function(){go('person',ev.person);}))]);}
 function years(p){var a=[];a.push(p.birth?'Born '+C.dateText(p.birth):'Birth year not known');if(p.death)a.push('died '+C.dateText(p.death));else if(p.status==='died')a.push('has died');else if(p.status==='living')a.push('living');
@@ -1233,7 +1237,7 @@ function personInto(el,id,inPanel){
   var card=h('div',{'class':'card'},h('h2',{text:p.name+(doc.me===id?' (you)':'')}),h('p',{'class':'small dim',text:years(p)}),p.note?h('p',{'class':'small',text:p.note}):null);
   var evs=Object.keys(doc.events).map(function(k){return doc.events[k];}).filter(function(e){return e.person===id;}).sort(function(a,b){return(a.date?C.year(a.date.lo):9999)-(b.date?C.year(b.date.lo):9999);});
   evs.forEach(function(e){var who=e.roles.filter(function(r){return ui.officiants||!C.isOfficiant(e,r);}).map(function(r){return r.who?nameOf(r.who)+' ('+C.roleLabel(e,r)+')':r.group;});
-    add(card,h('div',{'class':'ms'},swatch(C.groupOf(e)),h('div',{},h('strong',{text:C.msLabel(e)}),', '+C.dateText(e.date),h('div',{'class':'small',text:who.length?who.join(', '):'No one recorded'}),e.note?h('div',{'class':'small dim',text:e.note}):null),btn('Edit',function(){openEvent({ev:e.id});},'quiet',{'aria-label':'Edit '+C.msLabel(e)})));});
+    add(card,h('div',{'class':'ms'},swatch(C.groupOf(e)),h('div',{},h('strong',{text:C.msLabel(e)}),', '+C.dateText(e.date),e.place?h('div',{'class':'small','data-place':true,text:e.place}):null,h('div',{'class':'small',text:who.length?who.join(', '):'No one recorded'}),e.note?h('div',{'class':'small dim',text:e.note}):null),btn('Edit',function(){openEvent({ev:e.id});},'quiet',{'aria-label':'Edit '+C.msLabel(e)})));});
   add(card,h('div',{'class':'row',style:'margin-top:8px'},btn('Add milestone',function(){openEvent({person:id});},'primary'),btn('They stood with...',function(){openStoodWith(id);}),btn('Edit person',function(){openPerson(id);})));
   var present={};Object.keys(doc.events).forEach(function(k){present[C.groupOf(doc.events[k])]=1;});
   var filter=select('Chain filter',[['all','All milestones']].concat(Object.keys(T.GROUPS).filter(function(g){return present[g];}).map(function(g){return[g,T.GROUPS[g].label+' only'];})),st.chain,function(v){st.chain=v;render();});
@@ -1241,7 +1245,7 @@ function personInto(el,id,inPanel){
     var tree=C.walk(doc,id,dir,1,st.chain,st.expanded);
     function list(node){return h('ul',{'class':'chain'},node.kids.map(function(k){
       var li=h('li',{'data-walk':k.id});li.style.borderLeftColor=V.color(theme(),C.groupOf(doc.events[k.via[0].ev]));
-      var what=k.via.map(function(v){var e=doc.events[v.ev];return C.msLabel(e)+', '+C.dateText(e.date)+': '+C.roleLabel(e,v.role);}).join('; ');
+      var what=k.via.map(function(v){var e=doc.events[v.ev];return C.msLabel(e)+', '+C.dateText(e.date)+at(e)+': '+C.roleLabel(e,v.role);}).join('; ');
       if(k.seen){add(li,[btn(nameOf(k.id)+', already shown above',function(){choose(k.id);},'who'),h('div',{'class':'small dim',text:what})]);return li;}
       add(li,[btn(nameOf(k.id),function(){choose(k.id);},'who'),h('div',{'class':'small',text:what})]);
       if(k.more)add(li,btn(dir==='up'?'Show who stood with '+nameOf(k.id):'Show who '+nameOf(k.id)+' stood with',function(){st.expanded[dir+k.id]=1;render();},'quiet'));
@@ -1266,7 +1270,7 @@ function listView(v){
     all.sort(function(a,b){return nameOf(a.person).localeCompare(nameOf(b.person))||(a.date?C.year(a.date.lo):9999)-(b.date?C.year(b.date.lo):9999);});
     count.textContent=all.length+(all.length===1?' entry':' entries');
     all.forEach(function(e){var b=btn('',function(){openEvent({ev:e.id});},'entry',{'data-ev':e.id});
-      add(b,[swatch(C.groupOf(e)),' ',h('strong',{text:nameOf(e.person)}),h('div',{text:C.msLabel(e)+' ('+T.pack(e.tradition).label+'), '+C.dateText(e.date)}),
+      add(b,[swatch(C.groupOf(e)),' ',h('strong',{text:nameOf(e.person)}),h('div',{text:C.msLabel(e)+' ('+T.pack(e.tradition).label+'), '+C.dateText(e.date)+at(e)}),
         h('div',{'class':'small dim',text:e.roles.length?'Stood with them: '+e.roles.map(function(r){return r.who?nameOf(r.who)+' ('+C.roleLabel(e,r)+')':r.group;}).join(', '):'No one recorded'})]);add(body,b);});
     var lonely=people().filter(function(p){return!Object.keys(doc.events).some(function(k){var e=doc.events[k];return e.person===p||e.roles.some(function(r){return r.who===p;});});});
     if(!f.group&&!f.missing&&!f.house&&lonely.length)add(body,[h('h3',{text:'No milestones yet'}),h('div',{'class':'chips'},lonely.map(function(p){return btn(nameOf(p),function(){go('person',p);});}))]);}
@@ -1296,7 +1300,7 @@ function separate(inc){saveNow();if(store.charts[inc.id]||inc.id==='sample')inc.
 function askMatches(inc){
   var found=C.matchPeople(doc,inc),answer={};
   if(!found.length){finish();return;}
-  function card(d,id){var p=d.people[id],ev=Object.keys(d.events).filter(function(k){return d.events[k].person===id;}).map(function(k){var e=d.events[k];return C.msLabel(e)+' '+C.dateText(e.date);});
+  function card(d,id){var p=d.people[id],ev=Object.keys(d.events).filter(function(k){return d.events[k].person===id;}).map(function(k){var e=d.events[k];return C.msLabel(e)+' '+C.dateText(e.date)+at(e);});
     return h('div',{'class':'card'},h('strong',{text:p.name}),h('div',{'class':'small',text:p.birth?'Born '+C.dateText(p.birth):'Birth year not known'}),h('div',{'class':'small dim',text:ev.join(', ')||'No milestones'}));}
   modal('Same people?',function(s){add(s,h('p',{'class':'small dim',text:'Nothing is merged on a name alone. Anything you leave undecided stays as two people.'}));
     found.forEach(function(m,i){var row=h('div',{'class':'step','data-match':i},h('div',{'class':'pair'},h('div',{},h('div',{'class':'small dim',text:'Yours'}),card(doc,m.a)),h('div',{},h('div',{'class':'small dim',text:'In the file'}),card(inc,m.b))),h('div',{'class':'small dim',text:'Suggested: '+m.why}));
